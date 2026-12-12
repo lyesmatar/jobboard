@@ -1,62 +1,62 @@
 {
- "generated": "2026-12-12T03:06:24.537Z",
- "count": 82,
+ "generated": "2026-12-12T09:52:33.728Z",
+ "count": 45,
  "sources": [
   {
    "id": "jobbank-ca",
    "name": "Job Bank Canada",
-   "raw": 440,
-   "state": "ok",
-   "message": "Fetched 440 raw postings this run.",
-   "kept": 12
+   "raw": 0,
+   "state": "empty",
+   "message": "Ran OK but returned nothing this run (may just mean no new matching jobs).",
+   "kept": 0
   },
   {
    "id": "adzuna-ca",
    "name": "Adzuna",
-   "raw": 244,
+   "raw": 252,
    "state": "ok",
-   "message": "Fetched 244 raw postings this run.",
-   "kept": 10
+   "message": "Fetched 252 raw postings this run.",
+   "kept": 11
   },
   {
    "id": "workcabin",
    "name": "WorkCabin",
-   "raw": 19,
-   "state": "ok",
-   "message": "Fetched 19 raw postings this run.",
-   "kept": 9
+   "raw": 0,
+   "state": "empty",
+   "message": "Ran OK but returned nothing this run (may just mean no new matching jobs).",
+   "kept": 0
   },
   {
    "id": "city-of-toronto",
    "name": "City of Toronto",
-   "raw": 118,
+   "raw": 115,
    "state": "ok",
-   "message": "Fetched 118 raw postings this run.",
+   "message": "Fetched 115 raw postings this run.",
    "kept": 5
   },
   {
    "id": "uoft",
    "name": "University of Toronto",
-   "raw": 271,
+   "raw": 258,
    "state": "ok",
-   "message": "Fetched 271 raw postings this run.",
+   "message": "Fetched 258 raw postings this run.",
    "kept": 4
   },
   {
    "id": "gcjobs",
    "name": "GC Jobs (federal)",
-   "raw": 477,
-   "state": "ok",
-   "message": "Fetched 477 raw postings this run.",
-   "kept": 17
+   "raw": 0,
+   "state": "error",
+   "message": "Last run failed: fetch failed",
+   "kept": 0
   },
   {
    "id": "toronto-zoo",
    "name": "Toronto Zoo",
-   "raw": 12,
+   "raw": 11,
    "state": "ok",
-   "message": "Fetched 12 raw postings this run.",
-   "kept": 12
+   "message": "Fetched 11 raw postings this run.",
+   "kept": 11
   },
   {
    "id": "ontario-public-service",
@@ -93,9 +93,9 @@
   {
    "id": "goodwork",
    "name": "GoodWork.ca",
-   "raw": 113,
+   "raw": 111,
    "state": "ok",
-   "message": "Fetched 113 raw postings this run.",
+   "message": "Fetched 111 raw postings this run.",
    "kept": 8
   },
   {
@@ -104,31 +104,54 @@
    "raw": 90,
    "state": "ok",
    "message": "Fetched 90 raw postings this run.",
-   "kept": 5
+   "kept": 6
   }
  ],
  "jobs": [
   {
-   "id": "toronto-zoo-9201014966245_8",
-   "title": "Seasonal Group Leader, Wild Encounters",
-   "org": "Toronto Zoo",
-   "location": "Toronto, ON",
-   "remote": "onsite",
-   "salaryMin": 43264,
-   "salaryMax": 43264,
-   "salaryText": "$20.80 per hour",
+   "id": "adzuna-6000301165",
+   "title": "Pest Control Technician",
+   "org": "Rentokil Initial",
+   "location": "Toronto, Ontario",
+   "remote": "unknown",
+   "salaryMin": 45000,
+   "salaryMax": 50000,
+   "salaryText": null,
    "category": "environmental",
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6bc020f1-8e3a-4ed0-afc7-34ff5157fca2&ccId=19000101_000001&lang=en_CA&selectedMenuKey=CurrentOpenings&jobId=577248",
-   "source": "Toronto Zoo",
-   "posted": "2026-12-11T14:45:00.000Z",
-   "closingDate": "2027-04-01",
-   "stillOpen": true,
+   "url": "https://www.adzuna.ca/details/6000301165?utm_medium=api&utm_source=cc077b69",
+   "source": "Adzuna",
+   "posted": "2026-12-11T17:44:43Z",
+   "closingDate": null,
+   "stillOpen": false,
    "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Team: Wildlife Care Rate of Pay: $20.80 per hour Category: Peak-Seasonal (Non-Permanent) Duration: Approx. March – September 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 2 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Apply Online b",
+   "tenure": "permanent",
+   "summary": "Job Description Job Description Pest Control Technician Number of vacancies: 1 The job advertisement is for an existing position Salary Range: $45,000-$50,000 Annually Applicants must be currently authorized to work in Canada. Please note that Rentokil Terminix does not provide Labour Market Impact Assessment (LMIA) sponsorship, work permit support, permanent residency support, or assistance with work permit renewals. Rentokil Terminix is the world's largest pest control company, offering the b…",
    "fit": "check",
    "fitWhy": [
-    "asks for current students OR equivalent training and experience — you may qualify"
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-866326633",
+   "title": "Environmental Technician",
+   "org": "exp",
+   "location": "Brampton, Ontario, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/866326633-environmental-technician",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-11T17:43:37.625Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Brampton, Ontario, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
    ]
   },
   {
@@ -385,164 +408,26 @@
    ]
   },
   {
-   "id": "Job Bank Canada-id=117832",
-   "title": "arborist",
-   "org": "City of Vancouver",
-   "location": "Vancouver (BC)",
-   "remote": "unknown",
-   "salaryMin": 97074,
-   "salaryMax": 97074,
-   "salaryText": "$46.67 hourly",
-   "category": "environmental",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50902490",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-11T08:00:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
-   "fit": "yes",
-   "fitWhy": [
-    "restoration field work — like your TRCA season"
-   ]
-  },
-  {
-   "id": "Job Bank Canada-id=1566576",
-   "title": "medical laboratory assistant",
-   "org": "Saskatchewan Health Authority",
-   "location": "Wolseley (SK)",
+   "id": "ecoworks-655090834",
+   "title": "Intermediate Environmental Scientist",
+   "org": "Vertex Resource Group",
+   "location": "County of Grande Prairie, Alberta, Canada",
    "remote": "unknown",
    "salaryMin": null,
    "salaryMax": null,
-   "salaryText": "Pay Band 11 $23.37 to $25.04 (3 step range)",
-   "category": "research",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50902159",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-11T07:00:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
-   "fit": "yes",
-   "fitWhy": [
-    "lab work — like your hospital lab job"
-   ]
-  },
-  {
-   "id": "Job Bank Canada-id=4085096",
-   "title": "supply teacher - elementary school",
-   "org": "Northeastern Catholic District School Board",
-   "location": "Cochrane (ON)",
-   "remote": "unknown",
-   "salaryMin": 52676,
-   "salaryMax": 120065,
-   "salaryText": "$52,676.00 to $120,065.00 annually",
-   "category": "education",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50901384",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-11T07:00:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
-   "fit": "no",
-   "fitWhy": [
-    "Ontario school-board teaching needs OCT certification (you're still working on it)"
-   ]
-  },
-  {
-   "id": "Job Bank Canada-id=2247971",
-   "title": "medical laboratory assistant",
-   "org": "NL Health Services",
-   "location": "St. John's (NL)",
-   "remote": "unknown",
-   "salaryMin": 48069,
-   "salaryMax": 56306,
-   "salaryText": "$23.11 to $27.07 hourly",
-   "category": "research",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50901281",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-11T06:00:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
-   "fit": "no",
-   "fitWhy": [
-    "asks for CMLTO / CSMLS medical-lab registration"
-   ]
-  },
-  {
-   "id": "Job Bank Canada-id=4085099",
-   "title": "special needs educational assistant",
-   "org": "South East Cornerstone Public School Division #209",
-   "location": "Oxbow (SK)",
-   "remote": "unknown",
-   "salaryMin": 45594,
-   "salaryMax": 45594,
-   "salaryText": "$21.92 hourly",
-   "category": "education",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50901171",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-11T06:00:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
-   "fit": "check",
-   "fitWhy": [
-    "school boards usually ask for an EA / ECE college certificate"
-   ]
-  },
-  {
-   "id": "Job Bank Canada-id=17770740",
-   "title": "laboratory demonstrator - post-secondary teaching assistance",
-   "org": "Cégep de Sherbrooke",
-   "location": "Sherbrooke (QC)",
-   "remote": "unknown",
-   "salaryMin": 57782,
-   "salaryMax": 77126,
-   "salaryText": "$27.78 to $37.08 hourly",
-   "category": "education",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50901068",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-11T05:00:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
-   "fit": "yes",
-   "fitWhy": [
-    "lab work — like your hospital lab job"
-   ]
-  },
-  {
-   "id": "Job Bank Canada-id=1566401",
-   "title": "forest fire officer",
-   "org": "Saskatchewan Public Safety Agency",
-   "location": "Pelican Narrows (SK)",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "30.32 - 38.00",
+   "salaryText": null,
    "category": "environmental",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50901106",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-11T05:00:00Z",
+   "url": "https://ecoworks.eco.ca/jobs/655090834-intermediate-environmental-scientist",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-11T09:43:37.625Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
    "tenure": "unknown",
-   "summary": null,
-   "fit": "check",
+   "summary": "Full-time · County of Grande Prairie, Alberta, Canada",
+   "fit": "yes",
    "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+    "lab work — like your hospital lab job"
    ]
   },
   {
@@ -557,7 +442,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/681390927-labourer-waste-management",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-11T03:04:03.590Z",
+   "posted": "2026-12-11T09:43:37.625Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -566,469 +451,6 @@
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "gcjobs-2233988",
-   "title": "Postdoctoral Research Program of the Government of Canada",
-   "org": "Natural Resources Canada",
-   "location": "Various Locations",
-   "remote": "unknown",
-   "salaryMin": 58563,
-   "salaryMax": 58563,
-   "salaryText": "$58,563",
-   "category": "research",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2233988&toggleLanguage=en",
-   "source": "GC Jobs (federal)",
-   "posted": "2026-12-10T23:02:39.017Z",
-   "closingDate": "2030-12-29",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Natural Resources Canada · Various language requirements and/or profiles · $58,563",
-   "fit": "no",
-   "fitWhy": [
-    "needs a completed PhD"
-   ]
-  },
-  {
-   "id": "gcjobs-2488298",
-   "title": "Parks Canada Summer Jobs – 2027",
-   "org": "Parks Canada",
-   "location": "Various Locations",
-   "remote": "unknown",
-   "salaryMin": 36920,
-   "salaryMax": 62400,
-   "salaryText": "$17.75 to $30.00 per hour",
-   "category": "environmental",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2488298&toggleLanguage=en",
-   "source": "GC Jobs (federal)",
-   "posted": "2026-12-10T23:02:36.825Z",
-   "closingDate": "2027-06-01",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Parks Canada · Various language requirements and/or profiles · $17.75 to $30.00 per hour",
-   "fit": "unknown",
-   "fitWhy": [
-    "couldn't read the requirements — open the posting"
-   ]
-  },
-  {
-   "id": "gcjobs-2452088",
-   "title": "Collection Direct Health Measures Specialist - Medical Laboratory Technologist/Assistant",
-   "org": "Statistics Canada",
-   "location": "Various Locations",
-   "remote": "unknown",
-   "salaryMin": 71741,
-   "salaryMax": 90184,
-   "salaryText": "$71,741 to $90,184",
-   "category": "research",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2452088&toggleLanguage=en",
-   "source": "GC Jobs (federal)",
-   "posted": "2026-12-10T23:02:35.683Z",
-   "closingDate": "2027-03-31",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Statistics Canada · Various language requirements and/or profiles · $71,741 to $90,184",
-   "fit": "yes",
-   "fitWhy": [
-    "French / bilingual — a plus for you",
-    "lab work — like your hospital lab job"
-   ]
-  },
-  {
-   "id": "gcjobs-2465304",
-   "title": "Student Summer Employment - Kouchibouguac National Park - Resource Conservation",
-   "org": "Parks Canada - New Brunswick Field Unit",
-   "location": "Kouchibouguac National Park of Canada (New Brunswick)",
-   "remote": "unknown",
-   "salaryMin": 36109,
-   "salaryMax": 57574,
-   "salaryText": "$17.36 to $27.68 per hour (Salary to be determined based on the level of education required by the student employment categories and the completed current academic level.)",
-   "category": "environmental",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2465304&toggleLanguage=en",
-   "source": "GC Jobs (federal)",
-   "posted": "2026-12-10T23:02:34.548Z",
-   "closingDate": "2027-02-03",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Parks Canada - New Brunswick Field Unit · English or French essential · $17.36 to $27.68 per hour (Salary to be determined based on the level of education required by the student employment categories and the completed current academic level.)",
-   "fit": "no",
-   "fitWhy": [
-    "only open to current students"
-   ]
-  },
-  {
-   "id": "gcjobs-2489907",
-   "title": "Anticipatory Student Field Technician – Fire & Vegetation",
-   "org": "Parks Canada - Resource Conservation - Banff Field Unit",
-   "location": "Banff (Alberta), Banff National Park of Canada (Alberta)",
-   "remote": "unknown",
-   "salaryMin": 47986,
-   "salaryMax": 58864,
-   "salaryText": "From $23.07 to $28.30 per hour",
-   "category": "environmental",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2489907&toggleLanguage=en",
-   "source": "GC Jobs (federal)",
-   "posted": "2026-12-10T23:02:32.797Z",
-   "closingDate": "2027-01-08",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Parks Canada - Resource Conservation - Banff Field Unit · English essential · From $23.07 to $28.30 per hour",
-   "fit": "no",
-   "fitWhy": [
-    "only open to current students"
-   ]
-  },
-  {
-   "id": "gcjobs-2476925",
-   "title": "Postdoctoral Fellow - Centrifugal Microfluidic Immune Monitoring (#26267)",
-   "org": "National Research Council Canada",
-   "location": "Boucherville (Québec)",
-   "remote": "unknown",
-   "salaryMin": 83985,
-   "salaryMax": 116641,
-   "salaryText": "$83,985 to $116,641",
-   "category": "research",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2476925&toggleLanguage=en",
-   "source": "GC Jobs (federal)",
-   "posted": "2026-12-10T23:02:32.207Z",
-   "closingDate": "2027-01-07",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "National Research Council Canada · English or French essential · $83,985 to $116,641",
-   "fit": "no",
-   "fitWhy": [
-    "needs a completed PhD"
-   ]
-  },
-  {
-   "id": "gcjobs-2476931",
-   "title": "Postdoctoral Fellow - Uncertainty Quantification and Calibration for Large Language Models (#26282)",
-   "org": "National Research Council Canada",
-   "location": "Ottawa (Ontario)",
-   "remote": "unknown",
-   "salaryMin": 83985,
-   "salaryMax": 116641,
-   "salaryText": "$83,985 to $116,641",
-   "category": "research",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2476931&toggleLanguage=en",
-   "source": "GC Jobs (federal)",
-   "posted": "2026-12-10T23:02:32.207Z",
-   "closingDate": "2027-01-07",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "National Research Council Canada · English essential · $83,985 to $116,641",
-   "fit": "no",
-   "fitWhy": [
-    "needs a completed PhD"
-   ]
-  },
-  {
-   "id": "gcjobs-2476939",
-   "title": "Postdoctoral Fellow, Infectious Diseases Team (#26293)",
-   "org": "National Research Council Canada",
-   "location": "Ottawa (Ontario)",
-   "remote": "unknown",
-   "salaryMin": 83985,
-   "salaryMax": 116641,
-   "salaryText": "$83,985 to $116,641",
-   "category": "research",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2476939&toggleLanguage=en",
-   "source": "GC Jobs (federal)",
-   "posted": "2026-12-10T23:02:32.207Z",
-   "closingDate": "2027-01-07",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "National Research Council Canada · English or French essential · $83,985 to $116,641",
-   "fit": "no",
-   "fitWhy": [
-    "needs a completed PhD"
-   ]
-  },
-  {
-   "id": "gcjobs-2433577",
-   "title": "Assistant Preventive Conservation Advisor",
-   "org": "Canadian Heritage - Heritage Branch",
-   "location": "Ottawa (Ontario)",
-   "remote": "unknown",
-   "salaryMin": 74995,
-   "salaryMax": 85266,
-   "salaryText": "$74,995 to $85,266",
-   "category": "environmental",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2433577&toggleLanguage=en",
-   "source": "GC Jobs (federal)",
-   "posted": "2026-12-10T23:02:32.206Z",
-   "closingDate": "2027-01-07",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Canadian Heritage - Heritage Branch · Bilingual - imperative · $74,995 to $85,266",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first",
-    "French / bilingual — a plus for you"
-   ]
-  },
-  {
-   "id": "gcjobs-2476921",
-   "title": "Postdoc Fellowship, Low-Cost Propulsion for Attritable Drone Swarm (#26214)",
-   "org": "National Research Council Canada",
-   "location": "Ottawa (Ontario)",
-   "remote": "unknown",
-   "salaryMin": 83985,
-   "salaryMax": 116164,
-   "salaryText": "$83,985 to $116,164",
-   "category": "research",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2476921&toggleLanguage=en",
-   "source": "GC Jobs (federal)",
-   "posted": "2026-12-10T23:02:32.206Z",
-   "closingDate": "2027-01-07",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "National Research Council Canada · English essential · $83,985 to $116,164",
-   "fit": "no",
-   "fitWhy": [
-    "needs a completed PhD"
-   ]
-  },
-  {
-   "id": "gcjobs-2483350",
-   "title": "Research Officer, Astronomer (#24000)",
-   "org": "National Research Council Canada",
-   "location": "Penticton (British Columbia)",
-   "remote": "unknown",
-   "salaryMin": 83985,
-   "salaryMax": 139068,
-   "salaryText": "$83,985 to $139,068",
-   "category": "research",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2483350&toggleLanguage=en",
-   "source": "GC Jobs (federal)",
-   "posted": "2026-12-10T23:02:31.625Z",
-   "closingDate": "2027-01-04",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "National Research Council Canada · Various language requirements and/or profiles · $83,985 to $139,068",
-   "fit": "unknown",
-   "fitWhy": [
-    "couldn't read the requirements — open the posting"
-   ]
-  },
-  {
-   "id": "gcjobs-2471854",
-   "title": "Water/Wastewater Treatment Operator",
-   "org": "Correctional Service Canada",
-   "location": "Agassiz (British Columbia)",
-   "remote": "unknown",
-   "salaryMin": 76253,
-   "salaryMax": 445120,
-   "salaryText": "$36.66 to $38.52 per hour (Plus Inmate Training Differential (ITD) 7.0% and Correctional Services Special Duty Allowance (CSSDA) $2140 per annum.)",
-   "category": "environmental",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2471854&toggleLanguage=en",
-   "source": "GC Jobs (federal)",
-   "posted": "2026-12-10T23:02:29.841Z",
-   "closingDate": "2026-12-22",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Correctional Service Canada · English essential · $36.66 to $38.52 per hour (Plus Inmate Training Differential (ITD) 7.0% and Correctional Services Special Duty Allowance (CSSDA) $2140 per annum.)",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first",
-    "French / bilingual — a plus for you"
-   ]
-  },
-  {
-   "id": "gcjobs-2487785",
-   "title": "Conservation Officer",
-   "org": "National Capital Commission",
-   "location": "Ottawa (Ontario)",
-   "remote": "unknown",
-   "salaryMin": 66836,
-   "salaryMax": 85106,
-   "salaryText": "$66,836 to $85,106",
-   "category": "environmental",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2487785&toggleLanguage=en",
-   "source": "GC Jobs (federal)",
-   "posted": "2026-12-10T23:02:29.841Z",
-   "closingDate": "2026-12-23",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "National Capital Commission · Bilingual - imperative · $66,836 to $85,106",
-   "fit": "unknown",
-   "fitWhy": [
-    "couldn't read the requirements — open the posting"
-   ]
-  },
-  {
-   "id": "gcjobs-2486050",
-   "title": "Laboratory Technician",
-   "org": "Canadian Grain Commission",
-   "location": "Winnipeg (Manitoba)",
-   "remote": "unknown",
-   "salaryMin": 71741,
-   "salaryMax": 90184,
-   "salaryText": "$71,741 to $90,184",
-   "category": "research",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2486050&toggleLanguage=en",
-   "source": "GC Jobs (federal)",
-   "posted": "2026-12-10T23:02:28.688Z",
-   "closingDate": "2026-12-17",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Canadian Grain Commission · English essential · $71,741 to $90,184",
-   "fit": "yes",
-   "fitWhy": [
-    "lab work — like your hospital lab job"
-   ]
-  },
-  {
-   "id": "gcjobs-2484460",
-   "title": "Research Officer, BIM-Enabled Code Compliance Checking and Digital Permitting (#25670)",
-   "org": "National Research Council Canada",
-   "location": "Ottawa (Ontario)",
-   "remote": "unknown",
-   "salaryMin": 83985,
-   "salaryMax": 168192,
-   "salaryText": "$83,985 to $168,192",
-   "category": "research",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2484460&toggleLanguage=en",
-   "source": "GC Jobs (federal)",
-   "posted": "2026-12-10T23:02:28.688Z",
-   "closingDate": "2026-12-17",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "National Research Council Canada · English essential · $83,985 to $168,192",
-   "fit": "unknown",
-   "fitWhy": [
-    "couldn't read the requirements — open the posting"
-   ]
-  },
-  {
-   "id": "gcjobs-2480181",
-   "title": "Research Assistant - Potato virus biology",
-   "org": "Agriculture and Agri-Food Canada - Science and Technology Branch",
-   "location": "Lethbridge (Alberta)",
-   "remote": "unknown",
-   "salaryMin": 52354,
-   "salaryMax": 79830,
-   "salaryText": "$25.17 to $38.38 per hour (Master's: $25.17 to $31.69; Doctorate: 29.64 to $38.38 – Varies as per the level of education and experience.)",
-   "category": "research",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2480181&toggleLanguage=en",
-   "source": "GC Jobs (federal)",
-   "posted": "2026-12-10T23:02:27.533Z",
-   "closingDate": "2026-12-15",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Agriculture and Agri-Food Canada - Science and Technology Branch · English essential · $25.17 to $38.38 per hour (Master's: $25.17 to $31.69; Doctorate: 29.64 to $38.38 – Varies as per the level of education and experience.)",
-   "fit": "no",
-   "fitWhy": [
-    "only open to current students"
-   ]
-  },
-  {
-   "id": "gcjobs-2487433",
-   "title": "Research Assistant: Agri-food and Bioproducts Processing",
-   "org": "Agriculture and Agri-Food Canada - Science and Technology Branch - Summerland Research and Development Centre",
-   "location": "Summerland (British Columbia)",
-   "remote": "unknown",
-   "salaryMin": 78909,
-   "salaryMax": 99200,
-   "salaryText": "$78,909 to $99,200 (Salary under review)",
-   "category": "research",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2487433&toggleLanguage=en",
-   "source": "GC Jobs (federal)",
-   "posted": "2026-12-10T23:02:26.961Z",
-   "closingDate": "2026-12-14",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Agriculture and Agri-Food Canada - Science and Technology Branch - Summerland Research and Development Centre · English essential · $78,909 to $99,200 (Salary under review)",
-   "fit": "yes",
-   "fitWhy": [
-    "lab work — like your hospital lab job"
-   ]
-  },
-  {
-   "id": "workcabin-48931",
-   "title": "Indigenous Summer Field Technologist",
-   "org": "Alberta Biodiversity Monitoring Institute",
-   "location": "Alberta, Canada",
-   "remote": "onsite",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://www.workcabin.ca/job/alberta-biodiversity-monitoring-institute-alberta-canada-contract-full-time-seasonal-indigenous-summer-field-technologist/",
-   "source": "WorkCabin",
-   "posted": "2026-12-10T16:37:33.000Z",
-   "closingDate": "2027-02-28",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Our Organization The Alberta Biodiversity Monitoring Institute (ABMI) is a not-for-profit, non-regulatory organization that delivers long-term environmental monitoring, biodiversity assessments, reporting, and information systems across Alberta. Working in partnership with the University of Alberta (UofA) and other members of Alberta’s research and environmental management communities, ABMI provides credible scientific information to help measure and understand the health of Alberta’s ecosystems. We are seeking an Indigenous intern to work as a summer field technologist and gain experience in ",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "workcabin-48914",
-   "title": "Summer Field Technologist (Up to 35 positions)",
-   "org": "Alberta Biodiversity Monitoring Institute",
-   "location": "Alberta, Canada",
-   "remote": "onsite",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://www.workcabin.ca/job/alberta-biodiversity-monitoring-institute-alberta-canada-contract-full-time-seasonal-summer-field-technologist-up-to-35-positions/",
-   "source": "WorkCabin",
-   "posted": "2026-12-10T16:08:24.000Z",
-   "closingDate": "2027-02-28",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Our Organization The Alberta Biodiversity Monitoring Institute (ABMI) is a not-for-profit, non-regulatory organization that delivers long-term environmental monitoring, biodiversity assessments, reporting, and information systems across Alberta. Working in partnership with the University of Alberta (UofA) and other members of Alberta’s research and environmental management communities, ABMI provides credible scientific information to help measure and understand the health of Alberta’s ecosystems. To support this work, ABMI via the UofA is seeking up to 35 qualified Summer Field Technologists t",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "Job Bank Canada-id=10350948990",
-   "title": "medical laboratory assistant",
-   "org": "In-Common Laboratories",
-   "location": "Don Mills (ON)",
-   "remote": "unknown",
-   "salaryMin": 43680,
-   "salaryMax": 49920,
-   "salaryText": "$21.00 to $24.00 hourly",
-   "category": "research",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50898605",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-10T13:00:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
-   "fit": "yes",
-   "fitWhy": [
-    "lab work — like your hospital lab job"
    ]
   },
   {
@@ -1055,52 +477,6 @@
    ]
   },
   {
-   "id": "Job Bank Canada-id=10350672270",
-   "title": "sustainability officer",
-   "org": "AuthenBalance Corporation",
-   "location": "Calgary (AB)",
-   "remote": "unknown",
-   "salaryMin": 60000,
-   "salaryMax": 70000,
-   "salaryText": "$60,000.00 to $70,000.00 annually",
-   "category": "environmental",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50896532",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-10T07:00:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "Job Bank Canada-id=1566221",
-   "title": "medical laboratory assistant",
-   "org": "St. Paul's Hospital",
-   "location": "Saskatoon (SK)",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "Pay Band 11 $23.37 to $25.04 (3 step range)",
-   "category": "research",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50896741",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-10T07:00:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
-   "fit": "yes",
-   "fitWhy": [
-    "lab work — like your hospital lab job"
-   ]
-  },
-  {
    "id": "adzuna-5997419125",
    "title": "Assistant Educator - Full-time & Casual Supply",
    "org": "Upper Canada Child Care",
@@ -1121,77 +497,6 @@
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "Job Bank Canada-id=3740536",
-   "title": "water and wastewater technician",
-   "org": "Nortera",
-   "location": "Saint-Denis-sur-Richelieu (QC)",
-   "remote": "unknown",
-   "salaryMin": 60507,
-   "salaryMax": 60507,
-   "salaryText": "$29.09 hourly",
-   "category": "environmental",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50895765",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-10T04:41:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first",
-    "French / bilingual — a plus for you"
-   ]
-  },
-  {
-   "id": "ecoworks-859858268",
-   "title": "Environmental Technician (temporary)",
-   "org": "Dhilmar Eleonore Inc",
-   "location": "Rouyn-Noranda, Quebec, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/859858268-environmental-technician-temporary",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-10T03:04:03.590Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Contract · Rouyn-Noranda, Quebec, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first",
-    "French / bilingual — a plus for you"
-   ]
-  },
-  {
-   "id": "Job Bank Canada-id=221671",
-   "title": "medical laboratory assistant",
-   "org": "Horizon Health Network",
-   "location": "Saint John (NB)",
-   "remote": "unknown",
-   "salaryMin": 57533,
-   "salaryMax": 61173,
-   "salaryText": "$27.66 to $29.41 hourly",
-   "category": "research",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50894889",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-10T00:00:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
-   "fit": "yes",
-   "fitWhy": [
-    "lab work — like your hospital lab job"
    ]
   },
   {
@@ -1287,6 +592,76 @@
    ]
   },
   {
+   "id": "ecoworks-859858268",
+   "title": "Environmental Technician (temporary)",
+   "org": "Dhilmar Eleonore Inc",
+   "location": "Rouyn-Noranda, Quebec, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/859858268-environmental-technician-temporary",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-09T09:43:37.625Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Contract · Rouyn-Noranda, Quebec, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first",
+    "French / bilingual — a plus for you"
+   ]
+  },
+  {
+   "id": "ecoworks-856412138",
+   "title": "Environmental Scientist",
+   "org": "AECOM",
+   "location": "Halifax, Nova Scotia, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/856412138-environmental-scientist",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-09T09:43:37.625Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Halifax, Nova Scotia, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-855914787",
+   "title": "Environmental Specialist (Summer Student)",
+   "org": "SUMMIT, An Earth Services Company",
+   "location": "Alberta, AB, CA",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/855914787-environmental-specialist-summer-student",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-09T09:43:37.625Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Internship · Alberta, AB, CA",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
    "id": "adzuna-5995851670",
    "title": "Registered Lab Technologist",
    "org": "Hamilton Health Sciences",
@@ -1333,75 +708,6 @@
    ]
   },
   {
-   "id": "ecoworks-856412138",
-   "title": "Environmental Scientist",
-   "org": "AECOM",
-   "location": "Halifax, Nova Scotia, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/856412138-environmental-scientist",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-09T03:04:03.590Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Halifax, Nova Scotia, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-855914787",
-   "title": "Environmental Specialist (Summer Student)",
-   "org": "SUMMIT, An Earth Services Company",
-   "location": "Alberta, AB, CA",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/855914787-environmental-specialist-summer-student",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-09T03:04:03.590Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Internship · Alberta, AB, CA",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-856412139",
-   "title": "Environmental Compliance Student",
-   "org": "Town of Orangeville Human Resources",
-   "location": "Orangeville, Ontario, Canada",
-   "remote": "unknown",
-   "salaryMin": 52562,
-   "salaryMax": 56846,
-   "salaryText": "C$ 25.27 - C$ 27.33 / hour",
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/856412139-environmental-compliance-student",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-09T03:04:03.590Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Contract · Orangeville, Ontario, Canada",
-   "fit": "no",
-   "fitWhy": [
-    "only open to current students"
-   ]
-  },
-  {
    "id": "city-of-toronto-608819517",
    "title": "Parks Handyworker 3",
    "org": "City of Toronto",
@@ -1419,29 +725,6 @@
    "vehicleRequired": false,
    "tenure": "temporary",
    "summary": "Parks & Natural Resources · Major Responsibilities: Performs manual tasks in park areas which require some gardening ability Operates various types of equipment, mechanized grounds maintenance and grass cutting equipment. Maintains parks turf by mowing, string trimming, fertilizing, clearing litter and removing garbage, as well as setting up semi-automatic and automatic irrigation systems. Cleans, maintains and makes minor repairs to park washrooms. Cleans, maintains and makes minor repairs to parks facilities and furnishings including, playing fields, ice rinks, parks benches, etc. Sets up eq",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "workcabin-48905",
-   "title": "Fisheries Coordinator",
-   "org": "Musqueam Indian Band",
-   "location": "Vancouver, BC",
-   "remote": "onsite",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://www.workcabin.ca/job/musqueam-indian-band-vancouver-bc-full-time-fisheries-coordinator/",
-   "source": "WorkCabin",
-   "posted": "2026-12-08T17:43:44.000Z",
-   "closingDate": null,
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Position Summary Reporting to the Fisheries Manager, the Administrative Coordinator provides advanced administrative, financial, project coordination, and departmental planning support to the Musqueam Fisheries Department. The position plays an important role in supporting the effective delivery of departmental programs, funding agreements, fisheries initiatives, and day-to-day operations. The Administrative Coordinator is responsible for coordinating departmental reporting and documentation, monitoring budgets and expenditures, tracking funding and contractual obligations, and supporting the ",
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
@@ -1512,29 +795,6 @@
    "vehicleRequired": false,
    "tenure": "temporary",
    "summary": "Parks & Natural Resources · Major Responsibilities: Maintains golf courses and related facilities to departmental standards as determined by the Supervisor of Golf Courses. Primary duties include, but are not limited to the following operational requirements: Operates all equipment related to golf course maintenance in a safe and efficient manner. Operates diesel and gasoline powered equipment, including farm tractors, greensmowers, both riding and walking, triplex units, mechanical sand rakes, fairway mowers, large rotary mowers, aerifiers, top dressers, utility vehicles, mechanical sprayers,",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "workcabin-48897",
-   "title": "Observatory Field Operations Coordinator",
-   "org": "Birds Canada",
-   "location": "Southern Ontario/Hybrid",
-   "remote": "hybrid",
-   "salaryMin": 56987,
-   "salaryMax": 56987,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://www.workcabin.ca/job/birds-canada-southern-ontario-hybrid-contract-full-time-observatory-field-operations-coordinator/",
-   "source": "WorkCabin",
-   "posted": "2026-12-07T19:17:54.000Z",
-   "closingDate": null,
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Birds Canada is a national charity that is protecting the birds we love by engaging people through science. Together with volunteers, donors, and collaborators across the country, we’re working toward a future where all bird species will thrive in healthy habitats. For more than 65 years, Birds Canada has brought together science, conservation action, and community involvement to make a difference for birds. Working with thousands of volunteers, supporters, researchers, and partners across Canada and beyond, we lead innovative science programs, advance conservation technology, engage people in",
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
@@ -1794,29 +1054,6 @@
    ]
   },
   {
-   "id": "workcabin-48867",
-   "title": "Regulations and Planning Officer (2 Positions)",
-   "org": "Conservation Sudbury",
-   "location": "Sudbury",
-   "remote": "hybrid",
-   "salaryMin": 90917,
-   "salaryMax": 90917,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://www.workcabin.ca/job/conservation-sudbury-sudbury-full-time-regulations-and-planning-officer/",
-   "source": "WorkCabin",
-   "posted": "2026-11-20T15:54:42.000Z",
-   "closingDate": null,
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "The Regulations and Planning Officer will work within a team in the delivery of programs in accordance with the Conservation Authorities Act and its regulations. This role focuses on development review, including the review of municipal planning applications, project permitting, compliance monitoring, and enforcement activities in accordance with Sections 28 and 29 of the Conservation Authorities Act. RESPONSIBILITIES Provide technical review of development plans including site plans, grading plans, landscaping plans, erosion and sediment control plans, building plans, and as-built drawings Pr",
-   "fit": "check",
-   "fitWhy": [
-    "asks for 3 years of experience — count your lab, GIS and field years"
-   ]
-  },
-  {
    "id": "uoft-608152417",
    "title": "Research Associate - GMC (Limited Term)",
    "org": "University of Toronto",
@@ -1863,52 +1100,6 @@
    ]
   },
   {
-   "id": "workcabin-48827",
-   "title": "Major Projects Coordinator",
-   "org": "Birds Canada",
-   "location": "Southern Ontario/Remote/Hybrid",
-   "remote": "hybrid",
-   "salaryMin": 69534,
-   "salaryMax": 74170,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://www.workcabin.ca/job/birds-canada-southern-ontario-remote-hybrid-contract-part-time-major-projects-coordinator/",
-   "source": "WorkCabin",
-   "posted": "2026-11-13T14:25:32.000Z",
-   "closingDate": null,
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Birds Canada is the country’s leading national organization dedicated to bird conservation. Our dedicated team of over 100 staff works alongside thousands of committed volunteers and supporters to uncover the science needed to understand birds, unite people and communities around conservation, and act to protect birds and their habitats. Together, we are Canada’s Voice for Birds. Birds Canada consistently sees strong employee wellness outcomes and high Employee Net Promoter Scores, reflecting a workplace where people feel supported, engaged, and proud of the work they do. Will you join us? POS",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "workcabin-48813",
-   "title": "Every Child Outdoors (ECO) Program Facilitator",
-   "org": "rare Charitable Research Reserve",
-   "location": "Cambridge, ON",
-   "remote": "onsite",
-   "salaryMin": 47840,
-   "salaryMax": 47840,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://www.workcabin.ca/job/rare-charitable-research-reserve-cambridge-on-contract-full-time-every-child-outdoors-eco-program-facilitator/",
-   "source": "WorkCabin",
-   "posted": "2026-11-06T15:51:28.000Z",
-   "closingDate": null,
-   "stillOpen": true,
-   "vehicleRequired": true,
-   "tenure": "temporary",
-   "summary": "Who You Are You are an educator with a particular enthusiasm for working with school-aged children. You understand that your success is only as good as the whole, and you foster meaningful relationships with rare’s community. You have high expectations for yourself and your work and a healthy appetite for experimentation, while being willing to learn from failure. You are comfortable working independently and making decisions in the field, while also recognizing the importance of being part of a team responsible for delivering our education program. You are curious, adaptable and eager to cont",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
    "id": "goodwork-76905",
    "title": "Every Child Outdoors (ECO) Program Facilitator",
    "org": "rare Charitable Research Reserve, Waterloo Region",
@@ -1926,52 +1117,6 @@
    "vehicleRequired": false,
    "tenure": "unknown",
    "summary": "full-time · rare Charitable Research Reserve, Waterloo Region · Ontario",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "workcabin-48777",
-   "title": "Environmental Programs Instructor – Contract based",
-   "org": "Vancouver Island University-Natural Resources Extension Program",
-   "location": "British Columbia (Various)",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://www.workcabin.ca/job/vancouver-island-university-natural-resources-extension-program-british-columbia-various-contract-environmental-programs-instructor-contract-based/",
-   "source": "WorkCabin",
-   "posted": "2026-10-29T19:39:03.000Z",
-   "closingDate": "2026-12-31",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Opportunity Vancouver Island University’s Natural Resources Extension Program (NREP) is seeking qualified, independent contract instructors to join our team and deliver industry-recognized training programs in the natural resource and environmental sectors. We are particularly interested in candidates with expertise in marine and/or freshwater aquatic assessment methodologies, environmental monitoring, erosion and sediment control and natural resource management. Ideal candidates will bring practical field experience, strong instructional or mentorship abilities, and a demonstrated capacity to",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "workcabin-48727",
-   "title": "Facilities and Maintenance Coordinator for Remote Coastal Research Station",
-   "org": "Salmon Coast Society",
-   "location": "Echo Bay, BC",
-   "remote": "onsite",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://www.workcabin.ca/job/salmon-coast-society-full-time-facilities-and-maintenance-coordinator-for-remote-coastal-research-station/",
-   "source": "WorkCabin",
-   "posted": "2026-10-19T18:59:00.000Z",
-   "closingDate": null,
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "permanent",
-   "summary": "Salmon Coast Society is a charitable organization and hub for coastal research, enabling high-quality and innovative science to sustain wild salmon and their ecosystems. We do this through the operation of a field station located in Kwikwasut’inuxw Haxwa’mis territory, in the Broughton Archipelago, near Echo Bay, BC. For more information, please visit salmoncoast.org. We are looking for one person to join our small team in the role of Facilities and Maintenance Coordinator. This position primarily oversees and manages the upkeep and improvements of our off-grid field station infrastructure. Th",
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
