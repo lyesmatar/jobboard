@@ -51,6 +51,7 @@ function relativeAgeToISO(text) {
 }
 
 const stripTags = s => String(s || "").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ")
+  .replace(/&ndash;|&mdash;/g, "–").replace(/&eacute;/g, "é").replace(/&egrave;/g, "è").replace(/&agrave;/g, "à").replace(/&hellip;/g, "…")
   .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#39;|&rsquo;|&apos;/g, "'")
   .replace(/&quot;|&ldquo;|&rdquo;/g, '"').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
   .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/\s+/g, " ").trim();
@@ -192,15 +193,22 @@ async function fromAdzuna(src) {
   const id = process.env.ADZUNA_APP_ID, key = process.env.ADZUNA_APP_KEY;
   if (!id || !key) { console.log("  adzuna: no ADZUNA_APP_ID/APP_KEY — skipped"); return []; }
   const out = [];
+  let nLocal = 0, nWide = 0;
   for (const term of cfg.search_terms) {
     const u = `https://api.adzuna.com/v1/api/jobs/${src.country || "ca"}/search/1`
       + `?app_id=${id}&app_key=${key}&results_per_page=50&max_days_old=${cfg.max_days_old || 7}`
-      + `&what=${encodeURIComponent(term)}&content-type=application/json`
-      // Search around home (sources.json "where" + "distance_km") so local jobs are not crowded out
-      // by the 50 newest postings from the whole country. Other boards still cover the rest of Canada.
-      + (src.where ? `&where=${encodeURIComponent(src.where)}&distance=${src.distance_km || 75}` : "");
+      + `&what=${encodeURIComponent(term)}&content-type=application/json`;
+    // Search around home first (sources.json "where" + "distance_km") so local jobs are not crowded
+    // out by the 50 newest postings from the whole country. Adzuna often answers a radius search
+    // with a 503 (seen 2026-12-11: 32 of 41 terms), so on any error fall back to the plain
+    // country-wide search for that term, which is what ran before.
+    const local = src.where ? u + `&where=${encodeURIComponent(src.where)}&distance=${src.distance_km || 75}` : null;
     try {
-      const data = await getJSON(u);
+      let data;
+      if (local) {
+        try { data = await getJSON(local); nLocal++; }
+        catch { await sleep(1200); data = await getJSON(u); nWide++; }
+      } else { data = await getJSON(u); nWide++; }
       for (const j of data.results || []) {
         out.push(normalize({
           id: "adzuna-" + j.id,
@@ -217,9 +225,10 @@ async function fromAdzuna(src) {
           summary: j.description,
         }));
       }
-    } catch (e) { console.log(`  adzuna "${term}": ${e.message}`); }
-    await sleep(400);
+    } catch (e) { console.log(`  adzuna "${term}": ${String(e.message).replace(/app_(id|key)=[^&\s]+/g, "app_$1=***")}`); }
+    await sleep(700);
   }
+  console.log(`  adzuna: ${nLocal} terms answered near ${src.where || "-"}, ${nWide} country-wide`);
   return out;
 }
 
