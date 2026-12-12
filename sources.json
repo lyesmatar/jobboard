@@ -10,7 +10,7 @@
   "_configured_for": "Environmental technician / ecological restoration / GIS / field & lab roles, plus educational-assistant & science-teaching roles, in the Toronto / GTA area, transit-accessible (no personal vehicle).",
 
   "keywords": {
-    "environmental": ["environmental", "ecolog", "conservation", "conservation authority", "ecological restoration", "habitat restoration", "wetland restoration", "stream restoration", "ecosystem restoration", "shoreline restoration", "land restoration", "riparian", "naturalization", "restoration technician", "restoration crew", "restoration project", "restoration ecolog", "watershed", "wetland", "habitat", "stream monitoring", "water quality", "biomonitoring", "benthic", "invasive species", "invasive plant", "invasive phragmites", "vegetation management", "integrated pest management", "pesticide", "herbicide", "exterminator", "plant health care", "biodiversity", "naturalist", "stewardship", "urban forestry", "arborist", "forestry", "silviculture", "tree planting", "reforestation", "vegetation", "terrestrial monitoring", "hydrolog", "soil sampling", "erosion", "fisheries", "shoreline", "field technician", "field assistant", "field crew", "environmental technician", "environmental technologist", "environmental monitoring", "environmental educ", "sustainability", "climate change", "climate adaptation", "climate resilience", "climate action", "GIS", "geospatial", "remote sensing", "spatial analysis", "parks", "forest", "ecosystem", "natural heritage", "natural resource", "wildlife", "fish", "water resources", "stormwater", "soil", "horticultur", "gardener", "tree planter", "tree care", "pest control", "cartograph", "wastewater", "spatial"],
+    "environmental": ["environmental", "ecolog", "conservation", "conservation authority", "ecological restoration", "habitat restoration", "wetland restoration", "stream restoration", "ecosystem restoration", "shoreline restoration", "land restoration", "riparian", "naturalization", "restoration technician", "restoration crew", "restoration project", "restoration ecolog", "watershed", "wetland", "habitat", "stream monitoring", "water quality", "biomonitoring", "benthic", "invasive species", "invasive plant", "invasive phragmites", "vegetation management", "integrated pest management", "pesticide", "herbicide", "exterminator", "plant health care", "biodiversity", "naturalist", "stewardship", "urban forestry", "arborist", "forestry", "silviculture", "tree planting", "reforestation", "vegetation", "terrestrial monitoring", "hydrolog", "soil sampling", "erosion", "fisheries", "shoreline", "field technician", "field assistant", "field crew", "environmental technician", "environmental technologist", "environmental monitoring", "environmental educ", "sustainability", "climate change", "climate adaptation", "climate resilience", "climate action", "GIS", "geospatial", "remote sensing", "spatial analysis", "parks", "forest", "ecosystem", "natural heritage", "natural resource", "wildlife", "fish", "water resources", "stormwater", "soil", "horticultur", "gardener", "greenskeeper", "handyworker", "eco program", "nature program", "outdoor program", "tree planter", "tree care", "pest control", "cartograph", "wastewater", "spatial"],
     "research": ["research assistant", "research analyst", "research associate", "research technician", "research coordinator", "laboratory technician", "lab technician", "field research", "research officer", "research technologist", "lab technologist", "laboratory assistant", "lab assistant", "medical laboratory", "microbiolog", "lab coordinator", "labs coordinator", "laboratory coordinator", "monitoring technician", "biologist", "limnologist", "ecologist", "phd position", "phd student", "phd candidate", "phd studentship", "doctoral", "graduate researcher", "graduate research assistant", "postdoctoral", "post-doctoral", "postdoc"],
     "education": ["educational assistant", "education assistant", "teaching assistant", "instructional assistant", "supply teacher", "occasional teacher", "science teacher", "environmental educator", "outdoor educator", "interpretive guide", "camp instructor", "nature interpreter", "lab demonstrator", "laboratory demonstrator", "eesa", "eesb", "eesc", "ggr", "eeb", "educator", "museum", "program facilitator", "camp counsel", "aide-enseignant", "enseignant"]
   },
@@ -34,7 +34,7 @@
 
   "_profile_rule": "Used by the qualification check in fetch-jobs.mjs: each kept job is tagged fit = yes / check / no / unknown. 'no' = the posting asks for something below that the owner doesn't have (a PhD, more years of experience than years_experience + 1, a licence such as P.Eng / OCT / CMLTO / ISA arborist, current student status, membership of an employment-equity group, or living in a specific town). The site hides 'no' jobs by default.",
   "profile": {
-    "years_experience": 4,
+    "years_experience": 2,
     "highest_degree": "masters",
     "status": "permanent resident",
     "languages": ["English", "French"]
@@ -60,6 +60,8 @@
       "type": "adzuna",
       "enabled": true,
       "country": "ca",
+      "where": "Toronto",
+      "distance_km": 75,
       "source_name": "Adzuna",
       "note": "Free API, big coverage + salary data. Register at https://developer.adzuna.com/signup and add ADZUNA_APP_ID / ADZUNA_APP_KEY as GitHub repo secrets. Skipped automatically if the secrets are missing - everything else still runs."
     },
@@ -106,6 +108,20 @@
       "source_name": "GC Jobs (federal)",
       "max_pages": 40,
       "note": "ADDED 2026-10-26. Every federal public-service job open to the public (Parks Canada, Fisheries and Oceans, Environment and Climate Change Canada, Natural Resources Canada, Agriculture Canada, …) - ~400 postings, 20 per page, all pages read each run. Real closing dates. No posted date on the list, so a job's date is the first run that saw it. Matched on job title only. Student jobs (FSWEP) are a separate system and not included."
+    },
+    {
+      "id": "toronto-zoo",
+      "type": "adp",
+      "enabled": true,
+      "assume_canada": true,
+      "source_name": "Toronto Zoo",
+      "org": "Toronto Zoo",
+      "cid": "6bc020f1-8e3a-4ed0-afc7-34ff5157fca2",
+      "ccId": "19000101_000001",
+      "default_location": "Toronto, ON",
+      "default_category": "environmental",
+      "include": "horticultur|conservation|wildlife|nature|browse|nutrition|zoo school|teaching|camp|wild encounters|guide|research|biolog|ecolog|education|interpret",
+      "note": "ADDED 2026-12-11. Toronto Zoo careers (ADP Workforce Now) - public JSON job list, about 20-25 open jobs, mostly seasonal postings that open in December. Only titles matching 'include' are kept. Closing dates come from the posting text ('Apply Online by ...')."
     },
     {
       "id": "ontario-public-service",

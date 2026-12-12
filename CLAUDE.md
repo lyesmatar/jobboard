@@ -54,7 +54,7 @@ transit-accessible (no personal vehicle). Adjust via `sources.json` and the
 - `sources.json` — source list + `search_terms` + `keywords` (field tagging) +
   the vehicle / relocation rules as prose notes.
 - `scripts/fetch-jobs.mjs` — Node 20, zero deps. Adapters: `adzuna`, `atom`
-  (Job Bank Canada), `rss`, `workcabin`, `successfactors` (City of Toronto, U of T), `gcjobs`, `greenhouse`, `lever`, `goodwork`, `ecoworks`
+  (Job Bank Canada), `rss`, `workcabin`, `successfactors` (City of Toronto, U of T), `gcjobs`, `adp` (Toronto Zoo), `greenhouse`, `lever`, `goodwork`, `ecoworks`
   (the last two are dedicated HTML scrapers — no feed exists — parsing the server-rendered
   listing pages; `max_pages` per source, default 3). Normalizes, tags a field by
   keyword, parses salary (annualizes hourly), flags `vehicleRequired` and `tenure`,
@@ -74,6 +74,22 @@ transit-accessible (no personal vehicle). Adjust via `sources.json` and the
   "persons residing in <town>". Sentences containing "asset/preferred" are ignored.
   GC Jobs' "selection MAY be limited to equity groups" boilerplate is NOT a restriction.
 - Frontend hides "no" by default ("Do I qualify?" checkbox; `?fit=all` shows them).
+
+## Fixes of 2026-12-11
+
+- **GoodWork kept 0 of 108**: its plain titles ("Program Coordinator") matched no keyword. GoodWork
+  and ECOWorks rows now get `defaultCategory: "environmental"`; GoodWork rows are `stillOpen`
+  (the board only lists open postings). `TITLE_BLOCK_3` drops the finance / admin / campaign /
+  farm titles this lets in, plus sessional lecturers and toddler-care posts.
+- **Fit check approved almost everything** (94 of 141 "yes", 87 with no reason). A "yes" now
+  needs a stated reason from the owner's real background (restoration, GIS, lab, pesticide,
+  water monitoring); French alone does not count. No reason = "check". `years_experience` is 2.
+- **Adzuna** searches around home (`where` + `distance_km` on its source entry) instead of the
+  50 newest postings in all of Canada per term.
+- **Toronto Zoo** added: `type: adp` (ADP Workforce Now public JSON list + per-job record).
+  Other ADP career sites can be added the same way with their `cid`.
+- `DEBUG_DUMP=1` writes `data/debug-raw.json` (every raw posting + kept flag) for local testing.
+  Do not commit that file.
 
 ## Fields & the frontend
 
