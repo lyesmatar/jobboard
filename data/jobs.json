@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T03:01:46.882Z",
- "count": 73,
+ "generated": "2026-12-12T03:06:24.537Z",
+ "count": 82,
  "sources": [
   {
    "id": "jobbank-ca",
@@ -13,10 +13,10 @@
   {
    "id": "adzuna-ca",
    "name": "Adzuna",
-   "raw": 50,
+   "raw": 244,
    "state": "ok",
-   "message": "Fetched 50 raw postings this run.",
-   "kept": 1
+   "message": "Fetched 244 raw postings this run.",
+   "kept": 10
   },
   {
    "id": "workcabin",
@@ -125,7 +125,7 @@
    "stillOpen": true,
    "vehicleRequired": false,
    "tenure": "temporary",
-   "summary": "Team: Wildlife Care Rate of Pay: $20.80 per hour Category: Peak-Seasonal (Non-Permanent) Duration: Approx. March &ndash; September 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 2 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Apply On",
+   "summary": "Team: Wildlife Care Rate of Pay: $20.80 per hour Category: Peak-Seasonal (Non-Permanent) Duration: Approx. March – September 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 2 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Apply Online b",
    "fit": "check",
    "fitWhy": [
     "asks for current students OR equivalent training and experience — you may qualify"
@@ -148,7 +148,7 @@
    "stillOpen": true,
    "vehicleRequired": false,
    "tenure": "temporary",
-   "summary": "Team: Nutrition Science Rate of Pay: $18.95 per hour Category: Peak-Seasonal (Non-Permanent) Duration: Approx. March &ndash; September 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 2 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Appl",
+   "summary": "Team: Nutrition Science Rate of Pay: $18.95 per hour Category: Peak-Seasonal (Non-Permanent) Duration: Approx. March – September 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 2 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Apply Onli",
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
@@ -171,7 +171,7 @@
    "stillOpen": true,
    "vehicleRequired": false,
    "tenure": "temporary",
-   "summary": "Team: Nutrition Science Rate of Pay: $18.95 per hour Category: Peak-Seasonal (Non-Permanent) Duration: Approx. March &ndash; September 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 1 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Appl",
+   "summary": "Team: Nutrition Science Rate of Pay: $18.95 per hour Category: Peak-Seasonal (Non-Permanent) Duration: Approx. March – September 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 1 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Apply Onli",
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
@@ -194,7 +194,7 @@
    "stillOpen": true,
    "vehicleRequired": false,
    "tenure": "temporary",
-   "summary": "Team: Wildlife Care Rate of Pay: $18.95 per hour Category: Peak-Seasonal (Non-Permanent) Duration: Approx. March &ndash; September 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 10 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Apply O",
+   "summary": "Team: Wildlife Care Rate of Pay: $18.95 per hour Category: Peak-Seasonal (Non-Permanent) Duration: Approx. March – September 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 10 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Apply Online ",
    "fit": "check",
    "fitWhy": [
     "asks for current students OR equivalent training and experience — you may qualify"
@@ -217,7 +217,7 @@
    "stillOpen": true,
    "vehicleRequired": false,
    "tenure": "temporary",
-   "summary": "Team: Wildlife Care Rate of Pay: $18.95 per hour Category: Peak-Seasonal (Non-Permanent) Duration: Approx. March &ndash; September 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 6 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Apply On",
+   "summary": "Team: Wildlife Care Rate of Pay: $18.95 per hour Category: Peak-Seasonal (Non-Permanent) Duration: Approx. March – September 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 6 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Apply Online b",
    "fit": "check",
    "fitWhy": [
     "asks for current students OR equivalent training and experience — you may qualify"
@@ -240,7 +240,7 @@
    "stillOpen": true,
    "vehicleRequired": false,
    "tenure": "temporary",
-   "summary": "Team: Learning & Engagement Rate of Pay: $20.80 per hour Category: Peak-Seasonal (Non-Permanent) Duration: May 11 &ndash; September 3, 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 5 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Appl",
+   "summary": "Team: Learning & Engagement Rate of Pay: $20.80 per hour Category: Peak-Seasonal (Non-Permanent) Duration: May 11 – September 3, 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 5 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Apply Onli",
    "fit": "check",
    "fitWhy": [
     "asks for current students OR equivalent training and experience — you may qualify"
@@ -263,7 +263,7 @@
    "stillOpen": true,
    "vehicleRequired": false,
    "tenure": "temporary",
-   "summary": "Team: Learning & Engagement Rate of Pay: $18.95 per hour Category: Peak-Seasonal (Non-Permanent) Duration: June 3 &ndash; September 3, 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 10 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. App",
+   "summary": "Team: Learning & Engagement Rate of Pay: $18.95 per hour Category: Peak-Seasonal (Non-Permanent) Duration: June 3 – September 3, 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 10 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Apply Onl",
    "fit": "check",
    "fitWhy": [
     "asks for current students OR equivalent training and experience — you may qualify"
@@ -286,7 +286,7 @@
    "stillOpen": true,
    "vehicleRequired": false,
    "tenure": "temporary",
-   "summary": "Team: Learning & Engagement Rate of Pay: $18.95 per hour Category: Peak-Seasonal (Non-Permanent) Duration: April 28 &ndash; September 6, 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 6 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Ap",
+   "summary": "Team: Learning & Engagement Rate of Pay: $18.95 per hour Category: Peak-Seasonal (Non-Permanent) Duration: April 28 – September 6, 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 6 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Apply On",
    "fit": "check",
    "fitWhy": [
     "asks for current students OR equivalent training and experience — you may qualify"
@@ -309,7 +309,7 @@
    "stillOpen": true,
    "vehicleRequired": false,
    "tenure": "temporary",
-   "summary": "Team: Learning & Engagement Rate of Pay: $18.95 per hour Category: Peak-Seasonal (Non-Permanent) Duration: May 31 &ndash; September 5, 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 2 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Appl",
+   "summary": "Team: Learning & Engagement Rate of Pay: $18.95 per hour Category: Peak-Seasonal (Non-Permanent) Duration: May 31 – September 5, 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 2 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Apply Onli",
    "fit": "check",
    "fitWhy": [
     "asks for current students OR equivalent training and experience — you may qualify"
@@ -332,7 +332,7 @@
    "stillOpen": true,
    "vehicleRequired": false,
    "tenure": "temporary",
-   "summary": "Team: Learning & Engagement Rate of Pay: $20.80 per hour Category: Peak-Seasonal (Non-Permanent) Duration: April 19 &ndash; September 11, 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 1 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. A",
+   "summary": "Team: Learning & Engagement Rate of Pay: $20.80 per hour Category: Peak-Seasonal (Non-Permanent) Duration: April 19 – September 11, 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 1 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Apply O",
    "fit": "check",
    "fitWhy": [
     "asks for current students OR equivalent training and experience — you may qualify"
@@ -355,7 +355,7 @@
    "stillOpen": true,
    "vehicleRequired": false,
    "tenure": "temporary",
-   "summary": "Team: Horticulture Rate of Pay: $18.95 per hour Category: Peak- Seasonal (Non-Permanent) Duration: Approx. March 1 &ndash; October 8, 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 10 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Appl",
+   "summary": "Team: Horticulture Rate of Pay: $18.95 per hour Category: Peak- Seasonal (Non-Permanent) Duration: Approx. March 1 – October 8, 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 10 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Apply Onli",
    "fit": "check",
    "fitWhy": [
     "asks for current students OR equivalent training and experience — you may qualify"
@@ -378,7 +378,7 @@
    "stillOpen": true,
    "vehicleRequired": false,
    "tenure": "temporary",
-   "summary": "Team: Learning & Engagement Rate of Pay: $21.31 per hour Category: Contract (Non-Permanent) Duration: Approx. June &ndash; September 2027 Hours of Work: 40 hours per week Number of Positions Open: 2 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Apply Online",
+   "summary": "Team: Learning & Engagement Rate of Pay: $21.31 per hour Category: Contract (Non-Permanent) Duration: Approx. June – September 2027 Hours of Work: 40 hours per week Number of Positions Open: 2 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Apply Online by Ap",
    "fit": "check",
    "fitWhy": [
     "asks for current students OR equivalent training and experience — you may qualify"
@@ -557,7 +557,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/681390927-labourer-waste-management",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-11T02:59:52.393Z",
+   "posted": "2026-12-11T03:04:03.590Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -1101,6 +1101,29 @@
    ]
   },
   {
+   "id": "adzuna-5997419125",
+   "title": "Assistant Educator - Full-time & Casual Supply",
+   "org": "Upper Canada Child Care",
+   "location": "Newmarket, York region",
+   "remote": "unknown",
+   "salaryMin": 42848,
+   "salaryMax": 48963,
+   "salaryText": null,
+   "category": "education",
+   "url": "https://www.adzuna.ca/details/5997419125?utm_medium=api&utm_source=cc077b69",
+   "source": "Adzuna",
+   "posted": "2026-12-10T05:49:01Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Upper Canada Child Care - “A smile on each child’s face…every day.” We are currently recruiting Assistant Educators to join our Team in Newmarket at the following location: Armitage Village PS. These positions are to fill existing and new vacancies. Pay Range: Assistant Educator $20.60 - $23.54/hour (includes General Operating Grant) plus Wage Enhancement Grant (up to $2.00/hr) and Split Shift Premium ($2.00/hr). *Candidates must be available to work a split shift in a before and after school p…",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
    "id": "Job Bank Canada-id=3740536",
    "title": "water and wastewater technician",
    "org": "Nortera",
@@ -1136,7 +1159,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/859858268-environmental-technician-temporary",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-10T02:59:52.393Z",
+   "posted": "2026-12-10T03:04:03.590Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -1241,6 +1264,75 @@
    ]
   },
   {
+   "id": "adzuna-5996960291",
+   "title": "Field Technician - Ontario- $40/hr",
+   "org": "Fuze HR Solutions Inc.",
+   "location": "Mississauga, Peel region",
+   "remote": "unknown",
+   "salaryMin": 83200,
+   "salaryMax": 83200,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.adzuna.ca/details/5996960291?utm_medium=api&utm_source=cc077b69",
+   "source": "Adzuna",
+   "posted": "2026-12-09T23:43:26Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "permanent",
+   "summary": "Job Description Job Description Electromechanical Installation Technician – Airport / GSE Location: Toronto, ON – Airport-Based / Field Role Employment Type: Full-Time, Permanent Compensation: $40/hr plus travel expenses Travel: Some travel to other Canadian airports required The Opportunity We are hiring an Electromechanical Installation Technician to join a growing Canadian technical team supporting the rollout of advanced telematics and fleet-management technology across major Canadian airpo…",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "adzuna-5995851670",
+   "title": "Registered Lab Technologist",
+   "org": "Hamilton Health Sciences",
+   "location": "Hamilton region, Ontario",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "research",
+   "url": "https://www.adzuna.ca/details/5995851670?utm_medium=api&utm_source=cc077b69",
+   "source": "Adzuna",
+   "posted": "2026-12-09T05:33:44Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "The Hamilton Regional Laboratory Medicine Program (HRLMP) is a collaborative program funded and operated jointly by Hamilton Health Sciences and St. Joseph's Hospital. The Program is committed to change and innovation, through education, service and research, to bring the highest quality science into healthcare for the benefit of the community and to participate in the clinical application and interpretation of the science. Successfully complete a course of study in Medical Laboratory Technolog…",
+   "fit": "no",
+   "fitWhy": [
+    "needs a professional registration you don't hold"
+   ]
+  },
+  {
+   "id": "adzuna-5995806965",
+   "title": "Environmental Technician",
+   "org": "WSP USA",
+   "location": "Toronto, Ontario",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.adzuna.ca/details/5995806965?utm_medium=api&utm_source=cc077b69",
+   "source": "Adzuna",
+   "posted": "2026-12-09T05:18:38Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "The Opportunity Build the Future With Us - You'll contribute to one of Canada's landmark environmental remediation programs. WSP supports the Canadian Nuclear Laboratories on the Port Hope Area Initiative, and as part of our growing team, you'll play a role in ensuring the safe, efficient, and high‑quality verification of remediation following the removal of Low‑Level Radioactive Waste. This work matters - and your impact will help safeguard communities, the environment, and future generations.…",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
    "id": "ecoworks-856412138",
    "title": "Environmental Scientist",
    "org": "AECOM",
@@ -1252,7 +1344,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/856412138-environmental-scientist",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-09T02:59:52.393Z",
+   "posted": "2026-12-09T03:04:03.590Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -1275,7 +1367,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/855914787-environmental-specialist-summer-student",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-09T02:59:52.393Z",
+   "posted": "2026-12-09T03:04:03.590Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -1298,7 +1390,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/856412139-environmental-compliance-student",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-09T02:59:52.393Z",
+   "posted": "2026-12-09T03:04:03.590Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -1449,6 +1541,29 @@
    ]
   },
   {
+   "id": "adzuna-5993715885",
+   "title": "Environmental Monitor",
+   "org": "Canacre",
+   "location": "Toronto, Ontario",
+   "remote": "unknown",
+   "salaryMin": 75000,
+   "salaryMax": 105000,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.adzuna.ca/details/5993715885?utm_medium=api&utm_source=cc077b69",
+   "source": "Adzuna",
+   "posted": "2026-12-07T16:58:43Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Canacre’s core services focus on leadership in Environment and Land services throughout the project lifecycle. At Canacre, we emphasize continuous development and growth. Our commitment to investing in industry knowledge and the expertise of our teams sets us apart. Our goals are to provide technical leadership for greater regulatory understanding and certainty and to build collaborative relationships with stakeholders, mitigating tomorrow’s environment, land and right-of-way risks today. At Ca…",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
    "id": "goodwork-77036",
    "title": "Bird Observatory Field Operations Coordinator",
    "org": "Birds Canada, Port Rowan",
@@ -1466,6 +1581,98 @@
    "vehicleRequired": false,
    "tenure": "unknown",
    "summary": "full-time · Birds Canada, Port Rowan · Ontario",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "adzuna-5992241333",
+   "title": "Project Coordinator, Environmental P&A",
+   "org": "Metrolinx",
+   "location": "Railway Lands, City of Toronto",
+   "remote": "unknown",
+   "salaryMin": 108576,
+   "salaryMax": 108576,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.adzuna.ca/details/5992241333?utm_medium=api&utm_source=cc077b69",
+   "source": "Adzuna",
+   "posted": "2026-12-06T05:27:36Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Description Metrolinx is connecting communities across the Greater Golden Horseshoe. Metrolinx operates GO Transit and UP Express, as well as the PRESTO fare payment system. We are also building new and improved rapid transit, including GO Expansion, Light Rail Transit routes, and major expansions to Toronto’s subway system, to get people where they need to go, better, faster and easier. Metrolinx is an agency of the Government of Ontario. At Metrolinx, equity, diversity and inclusion are essen…",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "adzuna-5992233014",
+   "title": "Casual Educational Assistant",
+   "org": "Hamilton-Wentworth District School Board",
+   "location": "Hamilton region, Ontario",
+   "remote": "unknown",
+   "salaryMin": 48380,
+   "salaryMax": 48380,
+   "salaryText": null,
+   "category": "education",
+   "url": "https://www.adzuna.ca/details/5992233014?utm_medium=api&utm_source=cc077b69",
+   "source": "Adzuna",
+   "posted": "2026-12-06T05:24:10Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Casual Educational Assistant Casual daily rate: $23.26/hour; Long-term occasional (LTO) rate: $29.92/hour About the Hamilton-Wentworth District School Board The Hamilton-Wentworth District School Board (HWDSB) is committed to decolonizing education, equity, engagement and innovation. We are guided by our vision, Growing Together , the mission that every student experiences a sense of belonging and engages in dynamic learning to reach their potential and build their own future. Our values of Com…",
+   "fit": "check",
+   "fitWhy": [
+    "school boards usually ask for an EA / ECE college certificate"
+   ]
+  },
+  {
+   "id": "adzuna-5992191156",
+   "title": "Microbiologist IV",
+   "org": "Teva Pharmaceuticals",
+   "location": "Toronto, Ontario",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "research",
+   "url": "https://www.adzuna.ca/details/5992191156?utm_medium=api&utm_source=cc077b69",
+   "source": "Adzuna",
+   "posted": "2026-12-06T05:10:57Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "We Are Teva We're Teva, a leading innovative biopharmaceutical company, enabled by a world-class generics business. Whether it's innovating in the fields of neuroscience and immunology or delivering high-quality medicine worldwide, we're dedicated to addressing patients' needs now and in the future. Here, you will be part of a high-performing, inclusive culture that values fresh thinking and collaboration. You'll have the room to grow, the flexibility to balance life with work, and the opportun…",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "adzuna-5991383084",
+   "title": "Environmental Service Technician",
+   "org": "GFL Environmental",
+   "location": "Concord, York region",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.adzuna.ca/details/5991383084?utm_medium=api&utm_source=cc077b69",
+   "source": "Adzuna",
+   "posted": "2026-12-05T12:28:21Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Title: Environmental Service Technician Reports To: Environmental Service Supervisor Location: Thunder Bay and Region Job Description Summary GFL Environmental Services in Thunder Bay, ON is looking for Portable Washroom Service Technicians to join their Northern team! The day-to-day responsibilities of this role include delivering and servicing portable toilets/trailers, preparing units, and maintaining work trucks. Please note: Candidates must be willing to travel regionally; frequent driving…",
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
