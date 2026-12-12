@@ -152,7 +152,7 @@ function normalize(raw) {
     salaryMin: sal.salaryMin || null,
     salaryMax: sal.salaryMax || null,
     salaryText: raw.salaryText || null,
-    category: raw.category || categorize(catBlob),
+    category: raw.category || (c => c === "other" && raw.defaultCategory ? raw.defaultCategory : c)(categorize(catBlob)),
     url: raw.url,
     source: raw.source,
     posted: raw.posted,
@@ -172,7 +172,7 @@ function normalize(raw) {
 // Labels are tried in order, so an explicit "Closing Date:" beats a stray "deadline" in the body.
 // City of Toronto uses "Posting Period: 08-Oct-2026 to 23-Oct-2026" — the second date is the close.
 const CLOSING_LABELS = ["closing date", "posting end date", "posting close date", "posting period:[^.]{0,30}? to",
-  "closes on", "apply by", "application deadline", "posting expires on", "expiry date", "deadline"];
+  "closes on", "apply by", "apply online by", "application deadline", "posting expires on", "expiry date", "deadline"];
 const DATE_RE = "([A-Za-z]+\\.? \\d{1,2},? \\d{4}|\\d{4}-\\d{2}-\\d{2}|\\d{1,2}\\/\\d{1,2}\\/\\d{4}|\\d{1,2}-[A-Za-z]{3}-\\d{4})";
 function parseClosing(text) {
   if (!text) return null;
@@ -195,7 +195,10 @@ async function fromAdzuna(src) {
   for (const term of cfg.search_terms) {
     const u = `https://api.adzuna.com/v1/api/jobs/${src.country || "ca"}/search/1`
       + `?app_id=${id}&app_key=${key}&results_per_page=50&max_days_old=${cfg.max_days_old || 7}`
-      + `&what=${encodeURIComponent(term)}&content-type=application/json`;
+      + `&what=${encodeURIComponent(term)}&content-type=application/json`
+      // Search around home (sources.json "where" + "distance_km") so local jobs are not crowded out
+      // by the 50 newest postings from the whole country. Other boards still cover the rest of Canada.
+      + (src.where ? `&where=${encodeURIComponent(src.where)}&distance=${src.distance_km || 75}` : "");
     try {
       const data = await getJSON(u);
       for (const j of data.results || []) {
@@ -347,7 +350,9 @@ async function fromGoodwork(src) {
   const base = (src.url || "https://www.goodwork.ca/jobs").replace(/\/+$/, "");
   const pages = Math.max(1, src.max_pages || 3);
   const TYPE_RE = /^(full[- ]?time|part[- ]?time|contract|casual|seasonal|temporary|permanent|volunteer|internship|intern|co-?op|term|freelance|flexible|summer)/i;
-  const LOC_RE = /\b(ON|QC|BC|AB|MB|SK|NS|NB|NL|PE|YT|NT|NU)\b|remote|hybrid|virtual|anywhere in canada|\bcanada\b|\bGTA\b/i;
+  const LOC_RE = /\b(ON|QC|BC|AB|MB|SK|NS|NB|NL|PE|YT|NT|NU)\b|ontario|qu[eé]bec|british columbia|alberta|manitoba|saskatchewan|nova scotia|new brunswick|newfoundland|prince edward|yukon|remote|hybrid|virtual|anywhere in canada|\bcanada\b|\bGTA\b/i;
+  // Extra bits GoodWork puts before the employer: "3 positions", "May-August 2027", "4-8 months", "plein temps".
+  const EXTRA_RE = /positions?\b|months?\b|\b20\d\d\b|plein temps|temps partiel|^vol\.|accom|hours?\/w/i;
   const out = [];
   for (let p = 1; p <= pages; p++) {
     const u = p === 1 ? base : `${base}/${p}`;
@@ -371,6 +376,7 @@ async function fromGoodwork(src) {
         let parts = trailing.replace(/^[,\s]+/, "").split(/\s*,\s*/).filter(Boolean);
         let employmentType = null;
         if (parts.length && TYPE_RE.test(parts[0])) employmentType = parts.shift();
+        while (parts.length > 1 && (EXTRA_RE.test(parts[0]) || TYPE_RE.test(parts[0]))) parts.shift();
         let location = "";
         for (let k = parts.length - 1; k >= 0; k--) {
           if (LOC_RE.test(parts[k])) { location = parts.slice(k).join(", "); parts = parts.slice(0, k); break; }
@@ -383,6 +389,10 @@ async function fromGoodwork(src) {
           location,
           url: "https://www.goodwork.ca" + idM[0],
           source: "GoodWork.ca",
+          // GoodWork is an environmental board: a plain title ("Program Coordinator") still belongs.
+          defaultCategory: "environmental",
+          // It only lists postings that are open ("Status: Open/apply now"), so skip the 7-day cap.
+          stillOpen: /Status:\s*Open/i.test(c),
           posted: posted && !isNaN(posted) ? posted.toISOString() : new Date().toISOString(),
           employmentType,
           summary: [employmentType, org, location].filter(Boolean).join(" · ") || null,
@@ -435,6 +445,7 @@ async function fromEcoworks(src) {
           salaryText,
           url: "https://ecoworks.eco.ca" + idM[0],
           source: src.source_name || "ECOWorks",
+          defaultCategory: "environmental",
           posted,
           employmentType,
           summary: [employmentType, location].filter(Boolean).join(" · ") || null,
@@ -591,6 +602,58 @@ async function fromGCJobs(src) {
   return out;
 }
 
+// ADP Workforce Now career sites (Toronto Zoo). The careers page is a script shell, but it
+// reads a public JSON list: .../staffing/v1/job-requisitions?cid=<client id>&ccId=<career
+// centre id>, 20 per page ($skip=N). Each job's own record carries the full description.
+// The site only lists open jobs, so they are marked stillOpen. src.include = a title pattern:
+// only matching titles are kept (a zoo also hires cashiers, custodians and security guards).
+async function fromADP(src) {
+  const name = src.source_name || src.id;
+  const q = `cid=${src.cid}&ccId=${src.ccId || "19000101_000001"}&lang=en_CA&locale=en_CA`;
+  const api = "https://workforcenow.adp.com/mascsr/default/careercenter/public/events/staffing/v1/job-requisitions";
+  const H = { headers: { ...BROWSER_HEADERS, Accept: "application/json" } };
+  const include = src.include ? new RegExp(src.include, "i") : null;
+  const rows = [];
+  for (let skip = 0; skip < 200; skip += 20) {
+    const r = await fetch(`${api}?${q}&$top=20&$skip=${skip}`, H);
+    if (!r.ok) throw new Error(`${r.status} ${name} job list`);
+    const page = (await r.json()).jobRequisitions || [];
+    rows.push(...page);
+    if (page.length < 20) break;
+    await sleep(300);
+  }
+  const out = [];
+  for (const j of rows) {
+    const title = (j.requisitionTitle || "").trim();
+    if (!title || (include && !include.test(title))) continue;
+    const field = code => (j.customFieldGroup?.stringFields || []).find(x => x.nameCode?.codeValue === code)?.stringValue;
+    const date = (j.customFieldGroup?.dateFields || []).find(x => x.nameCode?.codeValue === "PostingDate")?.dateValue;
+    let desc = "";
+    try {
+      const r = await fetch(`${api}/${j.itemID}?${q}`, H);
+      if (r.ok) desc = (await r.json()).requisitionDescription || "";
+    } catch { /* keep the title-only row */ }
+    await sleep(300);
+    const text = stripTags(desc);
+    const pay = text.match(/Rate of Pay:\s*(\$[\d.,]+(?:\s*(?:-|–|to)\s*\$[\d.,]+)?\s*(?:per hour|\/\s*hour|hourly|per year|annually)?)/i);
+    out.push(normalize({
+      id: src.id + "-" + j.itemID,
+      title,
+      org: src.org || name,
+      location: src.default_location || "",
+      salaryText: pay ? pay[1].trim() : null,
+      url: `https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=${src.cid}&ccId=${src.ccId || "19000101_000001"}&lang=en_CA&selectedMenuKey=CurrentOpenings&jobId=${field("ExternalJobID") || ""}`,
+      source: name,
+      posted: PREV_POSTED.get(src.id + "-" + j.itemID) || (date && !isNaN(new Date(date)) ? new Date(date).toISOString() : new Date().toISOString()),
+      summary: text,
+      fullText: text,
+      defaultCategory: src.default_category || undefined,
+      stillOpen: true,
+    }));
+  }
+  return out;
+}
+
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 // First-seen dates from the previous run, for boards that don't publish a posted date (GC Jobs).
@@ -627,6 +690,7 @@ for (const src of cfg.sources) {
     else if (src.type === "workcabin") all.push(...await fromWorkcabin(src));
     else if (src.type === "successfactors") all.push(...await fromSuccessFactors(src));
     else if (src.type === "gcjobs") all.push(...await fromGCJobs(src));
+    else if (src.type === "adp") all.push(...await fromADP(src));
     else { err = `unknown source type "${src.type}"`; console.log("  " + err); }
   } catch (e) { err = e.message; console.log(`  ${src.id} failed: ${e.message}`); }
 
@@ -648,6 +712,7 @@ for (const src of cfg.sources) {
 }
 
 console.log(`\nCollected ${all.length} raw postings`);
+const DEBUG_RAW = process.env.DEBUG_DUMP ? all.map(j => ({ source: j.source, title: j.title, org: j.org, location: j.location, category: j.category, posted: j.posted, closingDate: j.closingDate, stillOpen: j.stillOpen, id: j.id })) : null;
 
 // Job titles that are clearly NOT in scope, even if "environmental" / "sustainability"
 // shows up somewhere in the description (ESG counsel, an accountant at a green firm, etc.)
@@ -672,6 +737,9 @@ const TITLE_BLOCK_2 = new RegExp("\\b(" + [
   "health (and|&) safety", "stationary", "energy specialist", "mining", "canvass\\w*",
   "early childhood", "ece", "rece", "child care", "childcare", "daycare", "administrative",
 ].join("|") + ")\\b|(?<!crew )\\blead\\b", "i");
+// Third block list (added 2026-12-11): university teaching posts (sessional lecturers need a
+// PhD or are for current grad students), toddler/preschool care, and subjects far from the owner's field.
+const TITLE_BLOCK_3 = /\b(sessional|lecturer|course instructor|toddler|preschool|infant|linguistics|informatics|reinforcement learning|battery|thin film|locates coordinator|contract administrator|controller|accounts payable|clerk|executive assistant|communications|campaigner|organizers?|farm|ranch|market garden\w*|content specialist|retrofits?|vegetarian|eit|designer|scheduler|safety advisor|farming|veggie|governance|file verification|measures coordinator)\b/i;
 // Upper-case "IT" only (case-sensitive) so "IT Field Technician" goes but nothing else does.
 const isITJob = t => /\bIT\b/.test(t);
 
@@ -696,6 +764,7 @@ let jobs = all.filter(j =>
   && wantedCats.has(j.category)
   && !TITLE_BLOCK.test(j.title)
   && !TITLE_BLOCK_2.test(j.title)
+  && !TITLE_BLOCK_3.test(j.title)
   && !isITJob(j.title)
   && !isBuildingResto(j)
   && (canadaOnly.has(j.source) || looksCanadian(j.location, j.summary || ""))
@@ -770,6 +839,9 @@ function assessFit(j) {
     no.push("Ontario school-board teaching needs OCT certification (you're still working on it)");
   if (/medical laboratory technologist/i.test(title) && !/assistant|technician/i.test(title))
     no.push("medical lab technologist roles need CMLTO registration");
+  if (/\bregistered\b/i.test(title)) no.push("needs a professional registration you don't hold");
+  if (/(teaching|instructional) assistant/i.test(title) && /University/i.test(j.source + " " + j.org))
+    check.push("university teaching-assistant posts usually go to current students");
   if (/\bstudent\b/i.test(title) && /GC Jobs|University of Toronto/.test(j.source))
     no.push("only open to current students");
   if (/\b(co-?op|summer student|internship)\b/i.test(title) && !t) check.push("often only open to current students");
@@ -780,7 +852,7 @@ function assessFit(j) {
   if (t) {
     const recruitingStudents = /ph\.?d\.? (position|studentship|opportunit|project|candidate)|graduate (student )?position|m\.?sc\.? (position|opportunit)|funded/i.test(title);
     if (!recruitingStudents && /full[- ]time student status|must be (a )?(currently )?(registered|enrolled)|currently enrolled|be enrolled (as a )?(full|in a|in an)|returning to (full[- ]time )?(studies|school)|must be a (full[- ]time )?student/i.test(t))
-      no.push("only open to current students");
+      (/(enrolled|student)[^.;]{0,160}\bor (the |an? )?equivalent/i.test(t) ? check : no).push(/(enrolled|student)[^.;]{0,160}\bor (the |an? )?equivalent/i.test(t) ? "asks for current students OR equivalent training and experience — you may qualify" : "only open to current students");
     if (/(completed|hold|holds|possess|possession of) (a |an )?(ph\.?\s?d|doctora)|(ph\.?\s?d\.?|doctoral degree|doctorate)\b[^.]{0,40}\b(is )?(required|essential)/i.test(t))
       no.push("needs a PhD");
     for (const s of sentences(t)) {
@@ -801,12 +873,21 @@ function assessFit(j) {
     if (yrs > have + 1) no.push(`asks for ${yrs}+ years of experience`);
     else if (yrs >= Math.max(3, have - 1)) check.push(`asks for ${yrs} years of experience — count your lab, GIS and field years`);
     if (/\b(bilingual|french)\b/i.test(t)) plus.push("French / bilingual — a plus for you");
+    // Say WHY a job is a yes: which of the owner's real strengths the posting mentions.
+    const hit = re => re.test(title) || (t.match(new RegExp(re.source, re.flags.includes("g") ? re.flags : re.flags + "g")) || []).length >= 2;
+    if (hit(/\b(ecological restoration|habitat restoration|tree planting|planting|invasive (species|plant)|naturali[sz]ation|stewardship)\b/i)) plus.push("restoration field work — like your TRCA season");
+    if (hit(/\b(GIS|ArcGIS|QGIS|geospatial|Survey123|Field Maps)\b/)) plus.push("uses GIS — you have ArcGIS / QGIS");
+    if (hit(/\b(laborator(y|ies)|lab (technician|assistant|analyst)|sample (prep|analysis)|quality control)\b/i)) plus.push("lab work — like your hospital lab job");
+    if (hit(/\b(pesticide|herbicide|exterminator)\b/i)) plus.push("pesticide work — you hold a forestry exterminator licence");
+    if (hit(/\b(water quality|stream|benthic|biomonitoring|watershed)\b/i)) plus.push("water / stream monitoring — you have OBBN training");
   }
 
   const uniq = a => [...new Set(a)];
   if (no.length) return { fit: "no", fitWhy: uniq(no) };
   if (check.length) return { fit: "check", fitWhy: uniq(check) };
   if (!t || t.length < 300) return { fit: "unknown", fitWhy: ["couldn't read the requirements — open the posting"] };
+  // A yes with no reason is not a yes: nothing in the posting ties to the owner's background.
+  if (!plus.some(p => !/^French/.test(p))) return { fit: "check", fitWhy: uniq(["no hard blocker found, but nothing in the posting matches your field experience — read it first", ...plus]) };
   return { fit: "yes", fitWhy: uniq(plus) };
 }
 
@@ -846,6 +927,10 @@ console.log("  by source:", bySrc);
 // fold final kept-count per source into the status rows
 for (const s of status) s.kept = jobs.filter(j => j.source === s.name).length;
 
+if (DEBUG_RAW) {
+  const keptIds = new Set(jobs.map(j => j.id));
+  await writeFile(join(ROOT, "data", "debug-raw.json"), JSON.stringify(DEBUG_RAW.map(j => ({ ...j, kept: keptIds.has(j.id) })), null, 1));
+}
 const output = { generated: new Date().toISOString(), count: jobs.length, sources: status, jobs };
 await writeFile(join(ROOT, "data", "jobs.json"), JSON.stringify(output, null, 1) + "\n");
 console.log("\nWrote data/jobs.json");
