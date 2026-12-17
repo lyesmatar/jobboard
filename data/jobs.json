@@ -1,30 +1,30 @@
 {
- "generated": "2026-12-17T06:06:35.677Z",
- "count": 88,
+ "generated": "2026-12-17T13:27:12.434Z",
+ "count": 101,
  "sources": [
   {
    "id": "jobbank-ca",
    "name": "Job Bank Canada",
-   "raw": 427,
+   "raw": 442,
    "state": "ok",
-   "message": "Fetched 427 raw postings this run.",
-   "kept": 6
+   "message": "Fetched 442 raw postings this run.",
+   "kept": 9
   },
   {
    "id": "adzuna-ca",
    "name": "Adzuna",
-   "raw": 250,
+   "raw": 224,
    "state": "ok",
-   "message": "Fetched 250 raw postings this run.",
+   "message": "Fetched 224 raw postings this run.",
    "kept": 13
   },
   {
    "id": "workcabin",
    "name": "WorkCabin",
-   "raw": 0,
-   "state": "empty",
-   "message": "Ran OK but returned nothing this run (may just mean no new matching jobs).",
-   "kept": 0
+   "raw": 19,
+   "state": "ok",
+   "message": "Fetched 19 raw postings this run.",
+   "kept": 11
   },
   {
    "id": "city-of-toronto",
@@ -45,9 +45,9 @@
   {
    "id": "gcjobs",
    "name": "GC Jobs (federal)",
-   "raw": 468,
+   "raw": 460,
    "state": "ok",
-   "message": "Fetched 468 raw postings this run.",
+   "message": "Fetched 460 raw postings this run.",
    "kept": 18
   },
   {
@@ -93,9 +93,9 @@
   {
    "id": "goodwork",
    "name": "GoodWork.ca",
-   "raw": 123,
+   "raw": 121,
    "state": "ok",
-   "message": "Fetched 123 raw postings this run.",
+   "message": "Fetched 121 raw postings this run.",
    "kept": 12
   },
   {
@@ -104,7 +104,7 @@
    "raw": 90,
    "state": "ok",
    "message": "Fetched 90 raw postings this run.",
-   "kept": 22
+   "kept": 21
   }
  ],
  "jobs": [
@@ -526,6 +526,98 @@
    ]
   },
   {
+   "id": "adzuna-6008134525",
+   "title": "Field Technician",
+   "org": "Astro Pak",
+   "location": "Hamilton region, Ontario",
+   "remote": "onsite",
+   "salaryMin": 41600,
+   "salaryMax": 45760,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.adzuna.ca/details/6008134525?utm_medium=api&utm_source=cc077b69",
+   "source": "Adzuna",
+   "posted": "2026-12-17T05:52:45Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Astro Pak is the nation's leading precision cleaning and passivation contractor specializing in on-site cleaning of high purity gas and fluid systems, as well as precision cleaning of components and hardware at the company’s Cleanroom facilities. Astro Pak provides services to over 15 sectors including: Data Centers, Biotechnology, Pharmaceutical, Aerospace, Semiconductor, and other selected Industrial markets. The company, founded in 1959, has performed on-site precision chemical cleaning in e…",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "adzuna-6008123252",
+   "title": "Supply Educator",
+   "org": "Umbrella Family and Child Centres of Hamilton",
+   "location": "Hamilton region, Ontario",
+   "remote": "unknown",
+   "salaryMin": 56264,
+   "salaryMax": 56264,
+   "salaryText": null,
+   "category": "education",
+   "url": "https://www.adzuna.ca/details/6008123252?utm_medium=api&utm_source=cc077b69",
+   "source": "Adzuna",
+   "posted": "2026-12-17T05:44:34Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Childcare Centre Supply Educator Casual, Part-time Make a difference where it matters most – Become part of the Umbrella Family! Join Umbrella Family and embark on a journey where empathy, compassion and teaching with purpose guide our educators every step. Our nurturing environment empowers educators to innovate and grow, shaping futures in the classroom and beyond. With over 35 years of commitment to the Hamilton community, we pride ourselves on building meaningful connections that benefit ch…",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "adzuna-6008086732",
+   "title": "Environmental Field Technician",
+   "org": "EXP",
+   "location": "Thornhill, York region",
+   "remote": "unknown",
+   "salaryMin": 50407,
+   "salaryMax": 66819,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.adzuna.ca/details/6008086732?utm_medium=api&utm_source=cc077b69",
+   "source": "Adzuna",
+   "posted": "2026-12-17T05:28:46Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Description Environmental Field Technician Markham, ON At EXP, we're driven to provide innovative solutions for the world's built and natural environments. As a team of engineers, architects, designers, scientists, creators and a community of professionals, we bring diverse and talented people together to solve the world's most complex challenges. Here, you join a team that leverages differences, harnesses their entrepreneurial spirit in an employee-owned company, that believes diversity is wha…",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "Job Bank Canada-id=AGR26J-170597-000389",
+   "title": "Research Biologist",
+   "org": "Agriculture and Agri-Food Canada - Science and Technology Branch",
+   "location": "Lethbridge (AB)",
+   "remote": "unknown",
+   "salaryMin": 74292,
+   "salaryMax": 74292,
+   "salaryText": "$74,292.00 annually",
+   "category": "research",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50942372",
+   "source": "Job Bank Canada",
+   "posted": "2026-12-17T03:00:00Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": null,
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
    "id": "uoft-608145617",
    "title": "Research Associate - AP2D Labs (Limited Term)",
    "org": "University of Toronto",
@@ -583,7 +675,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/880123703-quantitative-hydrogeologist-modelling-specialist",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-17T00:03:08.418Z",
+   "posted": "2026-12-17T00:22:40.548Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -592,6 +684,121 @@
    "fit": "yes",
    "fitWhy": [
     "water / stream monitoring — you have OBBN training"
+   ]
+  },
+  {
+   "id": "Job Bank Canada-id=221911",
+   "title": "medical laboratory assistant",
+   "org": "Horizon Health Network",
+   "location": "Saint John (NB)",
+   "remote": "unknown",
+   "salaryMin": 57533,
+   "salaryMax": 61173,
+   "salaryText": "$27.66 to $29.41 hourly",
+   "category": "research",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50941790",
+   "source": "Job Bank Canada",
+   "posted": "2026-12-17T00:00:00Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": null,
+   "fit": "yes",
+   "fitWhy": [
+    "lab work — like your hospital lab job"
+   ]
+  },
+  {
+   "id": "Job Bank Canada-id=650615476451354326",
+   "title": "educational assistant",
+   "org": "Lethbridge School Division",
+   "location": "Lethbridge (AB)",
+   "remote": "unknown",
+   "salaryMin": 52541,
+   "salaryMax": 57970,
+   "salaryText": "$25.26 to $27.87 hourly",
+   "category": "education",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50941926",
+   "source": "Job Bank Canada",
+   "posted": "2026-12-17T00:00:00Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": null,
+   "fit": "check",
+   "fitWhy": [
+    "school boards usually ask for an EA / ECE college certificate"
+   ]
+  },
+  {
+   "id": "adzuna-6007496997",
+   "title": "Consultant, Environmental Geochemist",
+   "org": "Equest",
+   "location": "Toronto, Ontario",
+   "remote": "remote",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.adzuna.ca/details/6007496997?utm_medium=api&utm_source=cc077b69",
+   "source": "Adzuna",
+   "posted": "2026-12-16T20:27:19Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "permanent",
+   "summary": "Turn complex geochemical data into meaningful environmental solutions that shape the future of water management. ERM is seeking an experienced Consultant, Environmental Geochemist to join our Geochemistry team in Toronto, Ontario , with remote work options available. This is a full-time, permanent position offering the opportunity to contribute to major environmental projects, strengthen your technical expertise, and influence water management strategies across Canada's mining and oil and gas s…",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "workcabin-48946",
+   "title": "Grizzly Bear Monitoring Project Field Technician",
+   "org": "fRI Research",
+   "location": "Hinton, Alberta",
+   "remote": "onsite",
+   "salaryMin": 45760,
+   "salaryMax": 53560,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.workcabin.ca/job/fri-research-hinton-alberta-full-time-summer-field-technician/",
+   "source": "WorkCabin",
+   "posted": "2026-12-16T20:25:36.000Z",
+   "closingDate": null,
+   "stillOpen": true,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "fRI Research is a not-for-profit organization that conducts practical science to improve land and resource management. Our office is in Hinton, Alberta, a community that provides direct access to a wide range of outdoor recreational opportunities, including hiking, fishing, camping, wildlife viewing, OHVing, and many other activities. We are looking for seasonal field technicians to be a part of our grizzly bear team. Grizzly Bear Monitoring Project Field Technician The aim of the Grizzly Bear Monitoring Project team is to collect grizzly bear hair samples using non-invasive collection methods",
+   "fit": "check",
+   "fitWhy": [
+    "asks for 3 years of experience — count your lab, GIS and field years"
+   ]
+  },
+  {
+   "id": "workcabin-48947",
+   "title": "Temp. Resource Planner",
+   "org": "Grand River Conservation Authority",
+   "location": "Cambridge, Ontario",
+   "remote": "hybrid",
+   "salaryMin": 100526,
+   "salaryMax": 120640,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.workcabin.ca/job/grand-river-conservation-authority-cambridge-ontario-contract-full-time-temp-resource-planner/",
+   "source": "WorkCabin",
+   "posted": "2026-12-16T20:11:00.000Z",
+   "closingDate": null,
+   "stillOpen": true,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Who we are The Grand River Conservation Authority (GRCA) has an international reputation for excellence in managing the natural resources of the largest inland river system in southern Ontario. Our team is made up of committed and passionate experts in their fields, including scientists, engineers, researchers, educators, stewards, planners, foresters, recreation experts and much more. Every day, we come to work to improve the health of the natural environment of the Grand River watershed for those who call it home or come to visit. We are a progressive team, dedicated to lifelong learning, co",
+   "fit": "check",
+   "fitWhy": [
+    "asks for 3 years of experience — count your lab, GIS and field years"
    ]
   },
   {
@@ -629,7 +836,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/880046399-wastewater-treatment-operator",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-16T18:03:08.418Z",
+   "posted": "2026-12-16T18:22:40.548Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -652,7 +859,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/880032323-early-professional-vegetation-and-wetlands-ecologist",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-16T18:03:08.418Z",
+   "posted": "2026-12-16T18:22:40.548Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -675,7 +882,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/655051159-advisor-water-and-wastewater-strategic-infrastructure-planning",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-16T16:03:08.418Z",
+   "posted": "2026-12-16T15:22:40.548Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -698,7 +905,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/880032324-emie-calg-veg-wetland-ecologist",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-16T15:03:08.418Z",
+   "posted": "2026-12-16T15:22:40.548Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -707,6 +914,52 @@
    "fit": "no",
    "fitWhy": [
     "asks for 6+ years of experience"
+   ]
+  },
+  {
+   "id": "ecoworks-876276388",
+   "title": "Intermediate Environmental Scientist / Risk Assessor",
+   "org": "Clear-Site Solutions",
+   "location": "Remote (Calgary, Alberta, Canada)",
+   "remote": "remote",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "C$ 85k - C$ 110k / year",
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/876276388-intermediate-environmental-scientist-risk-assessor",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-16T13:22:40.548Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Remote (Calgary, Alberta, Canada)",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-880088188",
+   "title": "Junior Environmental Scientist / Technician",
+   "org": "AJM Environmental",
+   "location": "Calgary, Alberta, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/880088188-junior-environmental-scientist-technician",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-16T13:22:40.548Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Contract · Calgary, Alberta, Canada",
+   "fit": "no",
+   "fitWhy": [
+    "asks for P.Ag (agrologist) registration"
    ]
   },
   {
@@ -756,52 +1009,6 @@
    ]
   },
   {
-   "id": "ecoworks-876276388",
-   "title": "Intermediate Environmental Scientist / Risk Assessor",
-   "org": "Clear-Site Solutions",
-   "location": "Remote (Calgary, Alberta, Canada)",
-   "remote": "remote",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "C$ 85k - C$ 110k / year",
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/876276388-intermediate-environmental-scientist-risk-assessor",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-16T06:03:08.418Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Remote (Calgary, Alberta, Canada)",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-880088188",
-   "title": "Junior Environmental Scientist / Technician",
-   "org": "AJM Environmental",
-   "location": "Calgary, Alberta, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/880088188-junior-environmental-scientist-technician",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-16T06:03:08.418Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Contract · Calgary, Alberta, Canada",
-   "fit": "no",
-   "fitWhy": [
-    "asks for P.Ag (agrologist) registration"
-   ]
-  },
-  {
    "id": "Job Bank Canada-id=1567583",
    "title": "medical laboratory assistant",
    "org": "Saskatchewan Health Authority",
@@ -841,7 +1048,30 @@
    "stillOpen": false,
    "vehicleRequired": false,
    "tenure": "unknown",
-   "summary": "Hamilton Health Sciences fosters a culture of patient and staff safety, whereby all employees are guided by our Mission, Vision, Values, and Values Based Code of Conduct. Hamilton Health Sciences is a teaching hospital and all staff and physicians are expected to support students and other learners. To be considered for this opportunity applicants must apply during the posting period. All internal and external applicants may ONLY apply via the Careers website. This job posting is for an existin…",
+   "summary": "The Critical Care Research Program at Hamilton General Hospital runs clinical trials and observational studies in the intensive care unit (ICU), with a focus on care during critical illness and on recovery after critical illness. The Research Coordinator reports to the Principal Investigator (PI) and Director of ICU Research, and works alongside ICU physicians, nurses, allied health staff, and patient and family partners. Bachelor's degree in a health or science-related field. Minimum 3 years o…",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "adzuna-6006177320",
+   "title": "Consultant, Environmental Geochemist",
+   "org": "ERM",
+   "location": "Toronto, Ontario",
+   "remote": "remote",
+   "salaryMin": 73100,
+   "salaryMax": 94300,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.adzuna.ca/details/6006177320?utm_medium=api&utm_source=cc077b69",
+   "source": "Adzuna",
+   "posted": "2026-12-16T05:29:54Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Turn complex geochemical data into meaningful environmental solutions that shape the future of water management. ERM is seeking an experienced Consultant, Environmental Geochemist to join our Geochemistry team in Toronto, Ontario , with remote work options available. This is a full-time, permanent position offering the opportunity to contribute to major environmental projects, strengthen your technical expertise, and influence water management strategies across Canada's mining and oil and gas s…",
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
@@ -988,6 +1218,75 @@
    ]
   },
   {
+   "id": "ecoworks-877498117",
+   "title": "Climate Change Co-Op Student",
+   "org": "Hatch",
+   "location": "Mississauga, Ontario, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/877498117-climate-change-co-op-student",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-15T13:22:40.548Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Internship · Mississauga, Ontario, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-877491104",
+   "title": "25217 - SPI : Waste Management & Recycling",
+   "org": "Ministry of Justice UK",
+   "location": "Windsor, Ontario, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/877491104-25217-spi-waste-management-recycling",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-15T13:22:40.548Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Windsor, Ontario, Canada",
+   "fit": "yes",
+   "fitWhy": [
+    "water / stream monitoring — you have OBBN training"
+   ]
+  },
+  {
+   "id": "ecoworks-877491103",
+   "title": "25216 - NVI: Waste Management & Recycling",
+   "org": "Ministry of Justice UK",
+   "location": "Windsor, Ontario, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/877491103-25216-nvi-waste-management-recycling",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-15T13:22:40.548Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Windsor, Ontario, Canada",
+   "fit": "yes",
+   "fitWhy": [
+    "water / stream monitoring — you have OBBN training"
+   ]
+  },
+  {
    "id": "Job Bank Canada-id=117884",
    "title": "water and wastewater technician",
    "org": "Regional District of East Kootenay",
@@ -1008,29 +1307,6 @@
    "fit": "no",
    "fitWhy": [
     "asks for 5+ years of experience"
-   ]
-  },
-  {
-   "id": "adzuna-6005254730",
-   "title": "GIS Analyst",
-   "org": "Associated Engineering",
-   "location": "Vernon, Ottawa region",
-   "remote": "hybrid",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://www.adzuna.ca/details/6005254730?utm_medium=api&utm_source=cc077b69",
-   "source": "Adzuna",
-   "posted": "2026-12-15T11:45:27Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Job Description Job Description The opportunity: Associated Environmental Consultants, part of the Associated Engineering Group of companies, is a proudly Canadian, employee-owned organization. We are seeking a dedicated GIS Analyst to join our team in our Vernon office. In this role you will be responsible for providing GIS expertise to support environmental and engineering projects through the development, management, and visualization of spatial data. What we offer: Flexible/hybrid working a…",
-   "fit": "yes",
-   "fitWhy": [
-    "uses GIS — you have ArcGIS / QGIS"
    ]
   },
   {
@@ -1057,98 +1333,6 @@
    ]
   },
   {
-   "id": "adzuna-6005016532",
-   "title": "Environmental Coordinator (Construction)",
-   "org": "PACT",
-   "location": "Mississauga, Peel region",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://www.adzuna.ca/details/6005016532?utm_medium=api&utm_source=cc077b69",
-   "source": "Adzuna",
-   "posted": "2026-12-15T07:54:54Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "PACT (Pearson Accelerator Construction Team) is a General Partnership of Alberici, Amico, Kenaidan, and Obayashi, supported by design partners Egis, Mott MacDonald, and Weston Williamson Partners. Together, we are delivering Accelerator, a major program of Pearson LIFT (Long-term Investment in Facilities and Terminals), Toronto Pearson's infrastructure development plan. This multi-year program is designed to address immediate passenger growth demands while preparing Canada’s largest airport fo…",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-877498117",
-   "title": "Climate Change Co-Op Student",
-   "org": "Hatch",
-   "location": "Mississauga, Ontario, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/877498117-climate-change-co-op-student",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-15T06:03:08.418Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Internship · Mississauga, Ontario, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-877491104",
-   "title": "25217 - SPI : Waste Management & Recycling",
-   "org": "Ministry of Justice UK",
-   "location": "Windsor, Ontario, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/877491104-25217-spi-waste-management-recycling",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-15T06:03:08.418Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Windsor, Ontario, Canada",
-   "fit": "yes",
-   "fitWhy": [
-    "water / stream monitoring — you have OBBN training"
-   ]
-  },
-  {
-   "id": "ecoworks-877491103",
-   "title": "25216 - NVI: Waste Management & Recycling",
-   "org": "Ministry of Justice UK",
-   "location": "Windsor, Ontario, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/877491103-25216-nvi-waste-management-recycling",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-15T06:03:08.418Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Windsor, Ontario, Canada",
-   "fit": "yes",
-   "fitWhy": [
-    "water / stream monitoring — you have OBBN training"
-   ]
-  },
-  {
    "id": "Job Bank Canada-id=e136ea84-4734-49a4-bc36-3eb7cc",
    "title": "laboratory assistant, university",
    "org": "Universite du quebec en abitibi-temiscamingue",
@@ -1172,52 +1356,6 @@
    ]
   },
   {
-   "id": "adzuna-6004636850",
-   "title": "Occasional Teacher 2026-7 School Year",
-   "org": "Superior North Catholic District School Board",
-   "location": "Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "education",
-   "url": "https://www.adzuna.ca/details/6004636850?utm_medium=api&utm_source=cc077b69",
-   "source": "Adzuna",
-   "posted": "2026-12-15T00:54:05Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Job Details Qualified Supply Teachers 2026-27 Locations Our Lady of Lourdes Catholic School, Manitouwadge Holy Saviour Catholic School, Marathon St. Martin Catholic School, Terrace Bay Holy Angels Catholic School, Schreiber St. Edward Catholic School, Nipigon St. Hilary Catholic School, Red Rock St. Joseph Catholic School, Geraldton Our Lady of Fatima Catholic School, Longlac Start Date : As Soon As Possible Location : All SNCDSB School Locations Salary : $279.71/Day Vacancy Status: Existing Va…",
-   "fit": "no",
-   "fitWhy": [
-    "Ontario school-board teaching needs OCT certification (you're still working on it)"
-   ]
-  },
-  {
-   "id": "adzuna-6003979447",
-   "title": "Pest Control Technician",
-   "org": "Rentokil Initial",
-   "location": "Moncton, Westmorland",
-   "remote": "unknown",
-   "salaryMin": 38000,
-   "salaryMax": 39000,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://www.adzuna.ca/details/6003979447?utm_medium=api&utm_source=cc077b69",
-   "source": "Adzuna",
-   "posted": "2026-12-14T13:51:08Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "permanent",
-   "summary": "Applicants must be currently authorized to work in Canada. Please note that Rentokil Terminix does not provide Labour Market Impact Assessment (LMIA) sponsorship, work permit support, permanent residency support, or assistance with work permit renewals. The job advertisement is to build a candidate pipeline for the future openings. Salary Range: $35,000-$40,000 Annually About Rentokil-Terminix : Rentokil-Terminix Canada is one of the largest pest control providers to the property management sec…",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
    "id": "ecoworks-872299121",
    "title": "Environmental Scientist",
    "org": "Associated Engineering",
@@ -1229,7 +1367,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/872299121-environmental-scientist",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-14T06:03:08.418Z",
+   "posted": "2026-12-14T13:22:40.548Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -1252,7 +1390,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/872299120-environmental-planner",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-14T06:03:08.418Z",
+   "posted": "2026-12-14T13:22:40.548Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -1276,7 +1414,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/872278107-ecologist-intermediate",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-14T06:03:08.418Z",
+   "posted": "2026-12-14T13:22:40.548Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -1299,7 +1437,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/875163688-consulting-associate-environmental-scientist",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-14T06:03:08.418Z",
+   "posted": "2026-12-14T13:22:40.548Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -1322,7 +1460,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/875009811-carbon-black-production-technical-expert",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-14T06:03:08.418Z",
+   "posted": "2026-12-14T13:22:40.548Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -1380,6 +1518,29 @@
    ]
   },
   {
+   "id": "adzuna-6002393435",
+   "title": "Environmental Technician",
+   "org": "EXP",
+   "location": "Brampton, Peel region",
+   "remote": "unknown",
+   "salaryMin": 50407,
+   "salaryMax": 58613,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.adzuna.ca/details/6002393435?utm_medium=api&utm_source=cc077b69",
+   "source": "Adzuna",
+   "posted": "2026-12-13T05:44:11Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Description Environmental Technician Brampton, ON At EXP, we’re driven to provide innovative solutions for the world’s built and natural environments. As a team of engineers, architects, designers, scientists, creators and a community of professionals, we bring diverse and talented people together to solve the world’s most complex challenges. Here, you join a team that leverages differences, harnesses their entrepreneurial spirit in an employee-owned company, that believes diversity is what giv…",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
    "id": "ecoworks-872278106",
    "title": "Vegetation Ecologist (Junior)",
    "org": "Associated Engineering",
@@ -1391,7 +1552,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/872278106-vegetation-ecologist-junior",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-12T06:03:08.418Z",
+   "posted": "2026-12-12T13:22:40.548Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -1414,58 +1575,12 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/872299118-environmental-scientist-junior",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-12T06:03:08.418Z",
+   "posted": "2026-12-12T13:22:40.548Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
    "tenure": "unknown",
    "summary": "Full-time · Calgary, Alberta, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-866326633",
-   "title": "Environmental Technician",
-   "org": "exp",
-   "location": "Brampton, Ontario, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/866326633-environmental-technician",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-12T06:03:08.418Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Brampton, Ontario, Canada",
-   "fit": "yes",
-   "fitWhy": [
-    "water / stream monitoring — you have OBBN training"
-   ]
-  },
-  {
-   "id": "adzuna-6001046667",
-   "title": "Microbiology Technician",
-   "org": "AstraZeneca",
-   "location": "Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "research",
-   "url": "https://www.adzuna.ca/details/6001046667?utm_medium=api&utm_source=cc077b69",
-   "source": "Adzuna",
-   "posted": "2026-12-12T05:48:53Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Fusion Pharmaceuticals, a member of the AstraZeneca Group, is a clinical-stage oncology company focused on developing next generation radioconjugates (RCs) as precision medicines. Fusion has multiple pipeline programs entering early FIH trials. In addition, Fusion is pursuing combination programs between RCs and other therapeutic modalities including DNA Damage Response Inhibitors (DDRis) and immune-oncology agents. To support execution for these programs, Fusion has a fully operational Good Ma…",
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
@@ -1492,6 +1607,29 @@
    "fit": "yes",
    "fitWhy": [
     "lab work — like your hospital lab job"
+   ]
+  },
+  {
+   "id": "adzuna-6000290929",
+   "title": "Pest Control Technician",
+   "org": "Rentokil Initial",
+   "location": "Richmond Hill, York region",
+   "remote": "unknown",
+   "salaryMin": 45000,
+   "salaryMax": 50000,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.adzuna.ca/details/6000290929?utm_medium=api&utm_source=cc077b69",
+   "source": "Adzuna",
+   "posted": "2026-12-11T17:40:22Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "permanent",
+   "summary": "Job Description Job Description Pest Control Technician Number of vacancies: 1 The job advertisement is for an existing position Salary Range: $45,000-$50,000 Annually Applicants must be currently authorized to work in Canada. Please note that Rentokil Terminix does not provide Labour Market Impact Assessment (LMIA) sponsorship, work permit support, permanent residency support, or assistance with work permit renewals. Rentokil Terminix is the world's largest pest control company, offering the b…",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
    ]
   },
   {
@@ -1584,6 +1722,98 @@
    "fit": "check",
    "fitWhy": [
     "asks for current students OR equivalent training and experience — you may qualify"
+   ]
+  },
+  {
+   "id": "ecoworks-655090834",
+   "title": "Intermediate Environmental Scientist",
+   "org": "Vertex Resource Group",
+   "location": "County of Grande Prairie, Alberta, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/655090834-intermediate-environmental-scientist",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-11T13:22:40.548Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · County of Grande Prairie, Alberta, Canada",
+   "fit": "yes",
+   "fitWhy": [
+    "lab work — like your hospital lab job"
+   ]
+  },
+  {
+   "id": "ecoworks-876284351",
+   "title": "Legislative Fellow",
+   "org": "Clean Air Council/Clean Air Action",
+   "location": "6d ago government government relations Remote <div class=\"position-relative d-flex al",
+   "remote": "remote",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/876284351-legislative-fellow",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-11T13:22:40.548Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · 6d ago government government relations Remote <div class=\"position-relative d-flex al",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-681390927",
+   "title": "Labourer Waste Management",
+   "org": "Regional Municipality of Peel",
+   "location": "Mississauga, Ontario, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/681390927-labourer-waste-management",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-11T13:22:40.548Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Part-time · Mississauga, Ontario, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-465391128",
+   "title": "Environmental Technician",
+   "org": "PRI Consultants",
+   "location": "Vancouver, British Columbia, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/465391128-environmental-technician",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-11T13:22:40.548Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Vancouver, British Columbia, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
    ]
   },
   {
@@ -1748,141 +1978,49 @@
    ]
   },
   {
-   "id": "adzuna-5999799099",
-   "title": "Environmental Science Intern",
-   "org": "AECOM",
-   "location": "Mississauga, Peel region",
-   "remote": "unknown",
+   "id": "workcabin-48931",
+   "title": "Indigenous Summer Field Technologist",
+   "org": "Alberta Biodiversity Monitoring Institute",
+   "location": "Alberta, Canada",
+   "remote": "onsite",
    "salaryMin": null,
    "salaryMax": null,
    "salaryText": null,
    "category": "environmental",
-   "url": "https://www.adzuna.ca/details/5999799099?utm_medium=api&utm_source=cc077b69",
-   "source": "Adzuna",
-   "posted": "2026-12-11T08:50:34Z",
-   "closingDate": null,
-   "stillOpen": false,
+   "url": "https://www.workcabin.ca/job/alberta-biodiversity-monitoring-institute-alberta-canada-contract-full-time-seasonal-indigenous-summer-field-technologist/",
+   "source": "WorkCabin",
+   "posted": "2026-12-10T16:37:33.000Z",
+   "closingDate": "2027-02-28",
+   "stillOpen": true,
    "vehicleRequired": false,
    "tenure": "temporary",
-   "summary": "Job Description AECOM is seeking an Environmental Science Intern to join our team in Mississauga, ON , supporting one of our client's airport development programs. This is a newly created position expected to start in January or May 2027 , for a 6- or 12-month term . This position will support the Environment & Sustainability team by assisting with environmental compliance reviews, technical documentation, environmental data analysis, field monitoring, and construction site inspections. The suc…",
+   "summary": "Our Organization The Alberta Biodiversity Monitoring Institute (ABMI) is a not-for-profit, non-regulatory organization that delivers long-term environmental monitoring, biodiversity assessments, reporting, and information systems across Alberta. Working in partnership with the University of Alberta (UofA) and other members of Alberta’s research and environmental management communities, ABMI provides credible scientific information to help measure and understand the health of Alberta’s ecosystems. We are seeking an Indigenous intern to work as a summer field technologist and gain experience in ",
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
    ]
   },
   {
-   "id": "ecoworks-655090834",
-   "title": "Intermediate Environmental Scientist",
-   "org": "Vertex Resource Group",
-   "location": "County of Grande Prairie, Alberta, Canada",
-   "remote": "unknown",
+   "id": "workcabin-48914",
+   "title": "Summer Field Technologist (Up to 35 positions)",
+   "org": "Alberta Biodiversity Monitoring Institute",
+   "location": "Alberta, Canada",
+   "remote": "onsite",
    "salaryMin": null,
    "salaryMax": null,
    "salaryText": null,
    "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/655090834-intermediate-environmental-scientist",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-11T06:03:08.418Z",
-   "closingDate": null,
-   "stillOpen": false,
+   "url": "https://www.workcabin.ca/job/alberta-biodiversity-monitoring-institute-alberta-canada-contract-full-time-seasonal-summer-field-technologist-up-to-35-positions/",
+   "source": "WorkCabin",
+   "posted": "2026-12-10T16:08:24.000Z",
+   "closingDate": "2027-02-28",
+   "stillOpen": true,
    "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · County of Grande Prairie, Alberta, Canada",
-   "fit": "yes",
-   "fitWhy": [
-    "lab work — like your hospital lab job"
-   ]
-  },
-  {
-   "id": "ecoworks-876284351",
-   "title": "Legislative Fellow",
-   "org": "Clean Air Council/Clean Air Action",
-   "location": "6d ago government government relations Remote <div class=\"position-relative d-flex al",
-   "remote": "remote",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/876284351-legislative-fellow",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-11T06:03:08.418Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · 6d ago government government relations Remote <div class=\"position-relative d-flex al",
+   "tenure": "temporary",
+   "summary": "Our Organization The Alberta Biodiversity Monitoring Institute (ABMI) is a not-for-profit, non-regulatory organization that delivers long-term environmental monitoring, biodiversity assessments, reporting, and information systems across Alberta. Working in partnership with the University of Alberta (UofA) and other members of Alberta’s research and environmental management communities, ABMI provides credible scientific information to help measure and understand the health of Alberta’s ecosystems. To support this work, ABMI via the UofA is seeking up to 35 qualified Summer Field Technologists t",
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-681390927",
-   "title": "Labourer Waste Management",
-   "org": "Regional Municipality of Peel",
-   "location": "Mississauga, Ontario, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/681390927-labourer-waste-management",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-11T06:03:08.418Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Part-time · Mississauga, Ontario, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-465391128",
-   "title": "Environmental Technician",
-   "org": "PRI Consultants",
-   "location": "Vancouver, British Columbia, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/465391128-environmental-technician",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-11T06:03:08.418Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Vancouver, British Columbia, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "adzuna-5997831491",
-   "title": "Laboratory Technician",
-   "org": "University of Toronto",
-   "location": "Toronto, Ontario",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "research",
-   "url": "https://www.adzuna.ca/details/5997831491?utm_medium=api&utm_source=cc077b69",
-   "source": "Adzuna",
-   "posted": "2026-12-10T07:53:27Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "About us: Home to over 40 departments and institutes, the University of Toronto's Temerty Faculty of Medicine lies at the heart of the Toronto Academic Health Science Network and is a global leader in ground-breaking research and education, spanning clinical medicine, basic science and the rehabilitation sciences sectors. Your opportunity: The Department of Immunology is an innovative and dynamic basic science department dedicated to excellence in research and teaching. We operate as an integra…",
-   "fit": "yes",
-   "fitWhy": [
-    "lab work — like your hospital lab job"
    ]
   },
   {
@@ -1949,6 +2087,29 @@
    "vehicleRequired": false,
    "tenure": "temporary",
    "summary": "Parks & Natural Resources · Major Responsibilities: Performs manual tasks in park areas which require some gardening ability Operates various types of equipment, mechanized grounds maintenance and grass cutting equipment. Maintains parks turf by mowing, string trimming, fertilizing, clearing litter and removing garbage, as well as setting up semi-automatic and automatic irrigation systems. Cleans, maintains and makes minor repairs to park washrooms. Cleans, maintains and makes minor repairs to parks facilities and furnishings including, playing fields, ice rinks, parks benches, etc. Sets up eq",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "workcabin-48905",
+   "title": "Fisheries Coordinator",
+   "org": "Musqueam Indian Band",
+   "location": "Vancouver, BC",
+   "remote": "onsite",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.workcabin.ca/job/musqueam-indian-band-vancouver-bc-full-time-fisheries-coordinator/",
+   "source": "WorkCabin",
+   "posted": "2026-12-08T17:43:44.000Z",
+   "closingDate": null,
+   "stillOpen": true,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Position Summary Reporting to the Fisheries Manager, the Administrative Coordinator provides advanced administrative, financial, project coordination, and departmental planning support to the Musqueam Fisheries Department. The position plays an important role in supporting the effective delivery of departmental programs, funding agreements, fisheries initiatives, and day-to-day operations. The Administrative Coordinator is responsible for coordinating departmental reporting and documentation, monitoring budgets and expenditures, tracking funding and contractual obligations, and supporting the ",
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
@@ -2025,6 +2186,29 @@
    ]
   },
   {
+   "id": "workcabin-48897",
+   "title": "Observatory Field Operations Coordinator",
+   "org": "Birds Canada",
+   "location": "Southern Ontario/Hybrid",
+   "remote": "hybrid",
+   "salaryMin": 56987,
+   "salaryMax": 56987,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.workcabin.ca/job/birds-canada-southern-ontario-hybrid-contract-full-time-observatory-field-operations-coordinator/",
+   "source": "WorkCabin",
+   "posted": "2026-12-07T19:17:54.000Z",
+   "closingDate": null,
+   "stillOpen": true,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Birds Canada is a national charity that is protecting the birds we love by engaging people through science. Together with volunteers, donors, and collaborators across the country, we’re working toward a future where all bird species will thrive in healthy habitats. For more than 65 years, Birds Canada has brought together science, conservation action, and community involvement to make a difference for birds. Working with thousands of volunteers, supporters, researchers, and partners across Canada and beyond, we lead innovative science programs, advance conservation technology, engage people in",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
    "id": "goodwork-77036",
    "title": "Bird Observatory Field Operations Coordinator",
    "org": "Birds Canada, Port Rowan",
@@ -2094,6 +2278,75 @@
    ]
   },
   {
+   "id": "workcabin-48867",
+   "title": "Regulations and Planning Officer (2 Positions)",
+   "org": "Conservation Sudbury",
+   "location": "Sudbury",
+   "remote": "hybrid",
+   "salaryMin": 90917,
+   "salaryMax": 90917,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.workcabin.ca/job/conservation-sudbury-sudbury-full-time-regulations-and-planning-officer/",
+   "source": "WorkCabin",
+   "posted": "2026-11-20T15:54:42.000Z",
+   "closingDate": null,
+   "stillOpen": true,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "The Regulations and Planning Officer will work within a team in the delivery of programs in accordance with the Conservation Authorities Act and its regulations. This role focuses on development review, including the review of municipal planning applications, project permitting, compliance monitoring, and enforcement activities in accordance with Sections 28 and 29 of the Conservation Authorities Act. RESPONSIBILITIES Provide technical review of development plans including site plans, grading plans, landscaping plans, erosion and sediment control plans, building plans, and as-built drawings Pr",
+   "fit": "check",
+   "fitWhy": [
+    "asks for 3 years of experience — count your lab, GIS and field years"
+   ]
+  },
+  {
+   "id": "workcabin-48827",
+   "title": "Major Projects Coordinator",
+   "org": "Birds Canada",
+   "location": "Southern Ontario/Remote/Hybrid",
+   "remote": "hybrid",
+   "salaryMin": 69534,
+   "salaryMax": 74170,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.workcabin.ca/job/birds-canada-southern-ontario-remote-hybrid-contract-part-time-major-projects-coordinator/",
+   "source": "WorkCabin",
+   "posted": "2026-11-13T14:25:32.000Z",
+   "closingDate": null,
+   "stillOpen": true,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Birds Canada is the country’s leading national organization dedicated to bird conservation. Our dedicated team of over 100 staff works alongside thousands of committed volunteers and supporters to uncover the science needed to understand birds, unite people and communities around conservation, and act to protect birds and their habitats. Together, we are Canada’s Voice for Birds. Birds Canada consistently sees strong employee wellness outcomes and high Employee Net Promoter Scores, reflecting a workplace where people feel supported, engaged, and proud of the work they do. Will you join us? POS",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "workcabin-48813",
+   "title": "Every Child Outdoors (ECO) Program Facilitator",
+   "org": "rare Charitable Research Reserve",
+   "location": "Cambridge, ON",
+   "remote": "onsite",
+   "salaryMin": 47840,
+   "salaryMax": 47840,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.workcabin.ca/job/rare-charitable-research-reserve-cambridge-on-contract-full-time-every-child-outdoors-eco-program-facilitator/",
+   "source": "WorkCabin",
+   "posted": "2026-11-06T15:51:28.000Z",
+   "closingDate": null,
+   "stillOpen": true,
+   "vehicleRequired": true,
+   "tenure": "temporary",
+   "summary": "Who You Are You are an educator with a particular enthusiasm for working with school-aged children. You understand that your success is only as good as the whole, and you foster meaningful relationships with rare’s community. You have high expectations for yourself and your work and a healthy appetite for experimentation, while being willing to learn from failure. You are comfortable working independently and making decisions in the field, while also recognizing the importance of being part of a team responsible for delivering our education program. You are curious, adaptable and eager to cont",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
    "id": "goodwork-76905",
    "title": "Every Child Outdoors (ECO) Program Facilitator",
    "org": "rare Charitable Research Reserve, Waterloo Region",
@@ -2111,6 +2364,52 @@
    "vehicleRequired": false,
    "tenure": "unknown",
    "summary": "full-time · rare Charitable Research Reserve, Waterloo Region · Ontario",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "workcabin-48777",
+   "title": "Environmental Programs Instructor – Contract based",
+   "org": "Vancouver Island University-Natural Resources Extension Program",
+   "location": "British Columbia (Various)",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.workcabin.ca/job/vancouver-island-university-natural-resources-extension-program-british-columbia-various-contract-environmental-programs-instructor-contract-based/",
+   "source": "WorkCabin",
+   "posted": "2026-10-29T19:39:03.000Z",
+   "closingDate": "2026-12-31",
+   "stillOpen": true,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Opportunity Vancouver Island University’s Natural Resources Extension Program (NREP) is seeking qualified, independent contract instructors to join our team and deliver industry-recognized training programs in the natural resource and environmental sectors. We are particularly interested in candidates with expertise in marine and/or freshwater aquatic assessment methodologies, environmental monitoring, erosion and sediment control and natural resource management. Ideal candidates will bring practical field experience, strong instructional or mentorship abilities, and a demonstrated capacity to",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "workcabin-48727",
+   "title": "Facilities and Maintenance Coordinator for Remote Coastal Research Station",
+   "org": "Salmon Coast Society",
+   "location": "Echo Bay, BC",
+   "remote": "onsite",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.workcabin.ca/job/salmon-coast-society-full-time-facilities-and-maintenance-coordinator-for-remote-coastal-research-station/",
+   "source": "WorkCabin",
+   "posted": "2026-10-19T18:59:00.000Z",
+   "closingDate": null,
+   "stillOpen": true,
+   "vehicleRequired": false,
+   "tenure": "permanent",
+   "summary": "Salmon Coast Society is a charitable organization and hub for coastal research, enabling high-quality and innovative science to sustain wild salmon and their ecosystems. We do this through the operation of a field station located in Kwikwasut’inuxw Haxwa’mis territory, in the Broughton Archipelago, near Echo Bay, BC. For more information, please visit salmoncoast.org. We are looking for one person to join our small team in the role of Facilities and Maintenance Coordinator. This position primarily oversees and manages the upkeep and improvements of our off-grid field station infrastructure. Th",
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
