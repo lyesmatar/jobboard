@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T05:26:26.841Z",
- "count": 126,
+ "generated": "2026-12-19T12:28:38.151Z",
+ "count": 124,
  "sources": [
   {
    "id": "jobbank-ca",
@@ -8,22 +8,22 @@
    "raw": 484,
    "state": "ok",
    "message": "Fetched 484 raw postings this run.",
-   "kept": 18
+   "kept": 17
   },
   {
    "id": "adzuna-ca",
    "name": "Adzuna",
-   "raw": 207,
+   "raw": 226,
    "state": "ok",
-   "message": "Fetched 207 raw postings this run.",
-   "kept": 17
+   "message": "Fetched 226 raw postings this run.",
+   "kept": 16
   },
   {
    "id": "workcabin",
    "name": "WorkCabin",
-   "raw": 21,
+   "raw": 20,
    "state": "ok",
-   "message": "Fetched 21 raw postings this run.",
+   "message": "Fetched 20 raw postings this run.",
    "kept": 11
   },
   {
@@ -45,9 +45,9 @@
   {
    "id": "gcjobs",
    "name": "GC Jobs (federal)",
-   "raw": 491,
+   "raw": 471,
    "state": "ok",
-   "message": "Fetched 491 raw postings this run.",
+   "message": "Fetched 471 raw postings this run.",
    "kept": 21
   },
   {
@@ -109,6 +109,52 @@
  ],
  "jobs": [
   {
+   "id": "adzuna-6011029929",
+   "title": "Environmental Aide",
+   "org": "Hamilton Health Sciences",
+   "location": "Hamilton region, Ontario",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.adzuna.ca/details/6011029929?utm_medium=api&utm_source=cc077b69",
+   "source": "Adzuna",
+   "posted": "2026-12-19T05:39:50Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Customer Support Services provides a variety of diverse services to clients in both the clinical and non-clinical areas of Hamilton Health Sciences as well external clients. The program was designed to serve an integrator function among support services. We are committed to providing the highest quality service, within existing resources, to our clients for the benefit of our patients and community. Services provided include Portering, Linen, Clinical and Core Housekeeping, Room Booking, Learni…",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "Job Bank Canada-id=2249093",
+   "title": "forestry conservation technician",
+   "org": "Public Service Commission, Government of Nova Scotia",
+   "location": "Truro (NS)",
+   "remote": "unknown",
+   "salaryMin": 40373,
+   "salaryMax": 54142,
+   "salaryText": "$19.41 to $26.03 hourly",
+   "category": "environmental",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50962523",
+   "source": "Job Bank Canada",
+   "posted": "2026-12-19T02:00:00Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": null,
+   "fit": "no",
+   "fitWhy": [
+    "only open to current students"
+   ]
+  },
+  {
    "id": "workcabin-49104",
    "title": "Watershed Stewardship Assistant",
    "org": "Oldman Watershed Council",
@@ -167,7 +213,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/884516312-intermediate-environmental-planner-infrastructure-resource-development",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-18T15:24:27.255Z",
+   "posted": "2026-12-18T15:26:35.877Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -245,6 +291,75 @@
    "fit": "no",
    "fitWhy": [
     "only open to current students"
+   ]
+  },
+  {
+   "id": "ecoworks-884403385",
+   "title": "Consultant, Wildlife Biologist",
+   "org": "ERM",
+   "location": "Vancouver, British Columbia, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/884403385-consultant-wildlife-biologist",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-18T12:26:35.877Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Vancouver, British Columbia, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-884403384",
+   "title": "Managing Technical Consultant, Wildlife Biologist",
+   "org": "ERM",
+   "location": "Vancouver, British Columbia, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/884403384-managing-technical-consultant-wildlife-biologist",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-18T12:26:35.877Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Vancouver, British Columbia, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-881844652",
+   "title": "Residential Construction Estimator / Pre-Construction Coordinator",
+   "org": "Severn Woods Fine Homes",
+   "location": "Toronto, Ontario, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "C$ 70k - C$ 90k / year",
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/881844652-residential-construction-estimator-pre-construction-coordinator",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-18T12:26:35.877Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Toronto, Ontario, Canada",
+   "fit": "no",
+   "fitWhy": [
+    "asks for 5+ years of experience"
    ]
   },
   {
@@ -403,7 +518,7 @@
    "stillOpen": false,
    "vehicleRequired": false,
    "tenure": "unknown",
-   "summary": "Hamilton Health Sciences fosters a culture of patient and staff safety, whereby all employees are guided by our Mission, Vision, Values, and Values Based Code of Conduct. Hamilton Health Sciences is a teaching hospital and all staff and physicians are expected to support students and other learners. To be considered for this opportunity applicants must apply during the posting period. All internal and external applicants may ONLY apply via the Careers website. This job posting is for an existin…",
+   "summary": "Under supervision and direction, responsible for the proper collection of appropriate specimens for laboratory testing on inpatients and outpatients. Performs a variety of laboratory tasks, including but not exclusive to specimen reception, sorting and labeling, data entry, specimen separation and preparation, which require learned manual skills rather than a technological training. Assists the Medical Laboratory Technologists in various sections within the Department of Laboratory Medicine. Th…",
    "fit": "yes",
    "fitWhy": [
     "lab work — like your hospital lab job"
@@ -426,7 +541,7 @@
    "stillOpen": false,
    "vehicleRequired": false,
    "tenure": "unknown",
-   "summary": "Hamilton Health Sciences fosters a culture of patient and staff safety, whereby all employees are guided by our Mission, Vision, Values, and Values Based Code of Conduct. Hamilton Health Sciences is a teaching hospital and all staff and physicians are expected to support students and other learners. To be considered for this opportunity applicants must apply during the posting period. All internal and external applicants may ONLY apply via the Careers website. This job posting is for an existin…",
+   "summary": "days, evenings, nights, weekends, holidays The Hamilton Regional Laboratory Medicine Program (HRLMP) is a collaborative program funded and operated jointly by the Hamilton Health Sciences and St. Joseph's Hospital. The Program is committed to change and innovation, through education, service and research, to bring the highest quality science into health care for the benefit of the community, and to participate in the clinical application and interpretation of the science. Hamilton Health Scienc…",
    "fit": "no",
    "fitWhy": [
     "needs a professional registration you don't hold"
@@ -457,7 +572,7 @@
   },
   {
    "id": "adzuna-6009550009",
-   "title": "Outdoor Educator, Team Building",
+   "title": "Outdoor Educator, Team Building (Part Time)",
    "org": "Evergreen",
    "location": "Toronto, Ontario",
    "remote": "unknown",
@@ -522,99 +637,6 @@
    "fit": "no",
    "fitWhy": [
     "only open to current students"
-   ]
-  },
-  {
-   "id": "ecoworks-884403385",
-   "title": "Consultant, Wildlife Biologist",
-   "org": "ERM",
-   "location": "Vancouver, British Columbia, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/884403385-consultant-wildlife-biologist",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-18T05:24:27.255Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Vancouver, British Columbia, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-884403384",
-   "title": "Managing Technical Consultant, Wildlife Biologist",
-   "org": "ERM",
-   "location": "Vancouver, British Columbia, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/884403384-managing-technical-consultant-wildlife-biologist",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-18T05:24:27.255Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Vancouver, British Columbia, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-881844652",
-   "title": "Residential Construction Estimator / Pre-Construction Coordinator",
-   "org": "Severn Woods Fine Homes",
-   "location": "Toronto, Ontario, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "C$ 70k - C$ 90k / year",
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/881844652-residential-construction-estimator-pre-construction-coordinator",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-18T05:24:27.255Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Toronto, Ontario, Canada",
-   "fit": "no",
-   "fitWhy": [
-    "asks for 5+ years of experience"
-   ]
-  },
-  {
-   "id": "ecoworks-882546220",
-   "title": "Summer Student - Field Operations - Pipeline & Carbon",
-   "org": "Wolf Midstream",
-   "location": "Fort Saskatchewan, Alberta, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/882546220-summer-student-field-operations-pipeline-carbon",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-18T05:24:27.255Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Internship · Fort Saskatchewan, Alberta, Canada",
-   "fit": "no",
-   "fitWhy": [
-    "only open to current students",
-    "only open to people already living in reasonable driving distance from Fort Saskatchewan"
    ]
   },
   {
@@ -826,6 +848,310 @@
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-882546220",
+   "title": "Summer Student - Field Operations - Pipeline & Carbon",
+   "org": "Wolf Midstream",
+   "location": "Fort Saskatchewan, Alberta, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/882546220-summer-student-field-operations-pipeline-carbon",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-17T12:26:35.877Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Internship · Fort Saskatchewan, Alberta, Canada",
+   "fit": "no",
+   "fitWhy": [
+    "only open to current students",
+    "only open to people already living in reasonable driving distance from Fort Saskatchewan"
+   ]
+  },
+  {
+   "id": "ecoworks-882546879",
+   "title": "Intermediate Environmental Planner",
+   "org": "AJM Environmental",
+   "location": "Calgary, Alberta, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/882546879-intermediate-environmental-planner",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-17T12:26:35.877Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Calgary, Alberta, Canada",
+   "fit": "no",
+   "fitWhy": [
+    "asks for 5+ years of experience"
+   ]
+  },
+  {
+   "id": "ecoworks-882546221",
+   "title": "Summer Student - Climate Change Response & Sustainability",
+   "org": "Halton Region",
+   "location": "Oakville, Ontario, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/882546221-summer-student-climate-change-response-sustainability",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-17T12:26:35.877Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Contract · Oakville, Ontario, Canada",
+   "fit": "no",
+   "fitWhy": [
+    "only open to current students",
+    "asks for Ontario College of Teachers certification (you're still working on it)"
+   ]
+  },
+  {
+   "id": "ecoworks-882545992",
+   "title": "Summer Student - Wastewater Collections Stations",
+   "org": "Halton Region",
+   "location": "Moncton, New Brunswick, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/882545992-summer-student-wastewater-collections-stations",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-17T12:26:35.877Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Internship · Moncton, New Brunswick, Canada",
+   "fit": "no",
+   "fitWhy": [
+    "only open to current students",
+    "asks for Ontario College of Teachers certification (you're still working on it)"
+   ]
+  },
+  {
+   "id": "ecoworks-882545991",
+   "title": "Summer Student - Water Resources Planning",
+   "org": "Halton Region",
+   "location": "Oakville, Ontario, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/882545991-summer-student-water-resources-planning",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-17T12:26:35.877Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Internship · Oakville, Ontario, Canada",
+   "fit": "no",
+   "fitWhy": [
+    "only open to current students",
+    "asks for Ontario College of Teachers certification (you're still working on it)"
+   ]
+  },
+  {
+   "id": "ecoworks-882545096",
+   "title": "Consultant, Ecologist",
+   "org": "ERM",
+   "location": "Vancouver, British Columbia, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/882545096-consultant-ecologist",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-17T12:26:35.877Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Vancouver, British Columbia, Canada",
+   "fit": "no",
+   "fitWhy": [
+    "asks for RPF (registered forester) status"
+   ]
+  },
+  {
+   "id": "ecoworks-882545095",
+   "title": "Consulting Associate, Ecologist",
+   "org": "ERM",
+   "location": "Vancouver, British Columbia, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/882545095-consulting-associate-ecologist",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-17T12:26:35.877Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Vancouver, British Columbia, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-882545094",
+   "title": "Intermediate Vegetation & Wetland Ecologist",
+   "org": "AJM Environmental",
+   "location": "Calgary, Alberta, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/882545094-intermediate-vegetation-wetland-ecologist",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-17T12:26:35.877Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Calgary, Alberta, Canada",
+   "fit": "no",
+   "fitWhy": [
+    "asks for P.Ag (agrologist) registration",
+    "asks for 5+ years of experience"
+   ]
+  },
+  {
+   "id": "ecoworks-881264361",
+   "title": "Quantitative Hydrogeologist (Modelling Specialist)",
+   "org": "True Environmental",
+   "location": "Remote (Saskatoon, SK, CA)",
+   "remote": "remote",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "C$ 100k - C$ 150k / year",
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/881264361-quantitative-hydrogeologist-modelling-specialist",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-17T12:26:35.877Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Remote (Saskatoon, SK, CA)",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-880046399",
+   "title": "Wastewater Treatment Operator",
+   "org": "Dexterra",
+   "location": "Nunavut, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/880046399-wastewater-treatment-operator",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-17T12:26:35.877Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Nunavut, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-880032323",
+   "title": "Early Professional - Vegetation and Wetlands Ecologist",
+   "org": "WSP",
+   "location": "Saskatoon, Saskatchewan, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/880032323-early-professional-vegetation-and-wetlands-ecologist",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-17T12:26:35.877Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Saskatoon, Saskatchewan, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-655051159",
+   "title": "Advisor, Water and Wastewater Strategic Infrastructure Planning",
+   "org": "Regional Municipality of Peel",
+   "location": "Brampton, Ontario, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/655051159-advisor-water-and-wastewater-strategic-infrastructure-planning",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-17T12:26:35.877Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Contract · Brampton, Ontario, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-880032324",
+   "title": "EMIE Calg - Veg & Wetland Ecologist",
+   "org": "Klohn Crippen Berger",
+   "location": "Calgary, Alberta, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/880032324-emie-calg-veg-wetland-ecologist",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-17T12:26:35.877Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Calgary, Alberta, Canada",
+   "fit": "no",
+   "fitWhy": [
+    "asks for 6+ years of experience"
    ]
   },
   {
@@ -1292,29 +1618,6 @@
    ]
   },
   {
-   "id": "adzuna-6008123252",
-   "title": "Supply Educator",
-   "org": "Umbrella Family and Child Centres of Hamilton",
-   "location": "Hamilton region, Ontario",
-   "remote": "unknown",
-   "salaryMin": 56264,
-   "salaryMax": 56264,
-   "salaryText": null,
-   "category": "education",
-   "url": "https://www.adzuna.ca/details/6008123252?utm_medium=api&utm_source=cc077b69",
-   "source": "Adzuna",
-   "posted": "2026-12-17T05:44:34Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Childcare Centre Supply Educator Casual, Part-time Make a difference where it matters most – Become part of the Umbrella Family! Join Umbrella Family and embark on a journey where empathy, compassion and teaching with purpose guide our educators every step. Our nurturing environment empowers educators to innovate and grow, shaping futures in the classroom and beyond. With over 35 years of commitment to the Hamilton community, we pride ourselves on building meaningful connections that benefit ch…",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
    "id": "adzuna-6008086732",
    "title": "Environmental Field Technician",
    "org": "EXP",
@@ -1335,286 +1638,6 @@
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-882546879",
-   "title": "Intermediate Environmental Planner",
-   "org": "AJM Environmental",
-   "location": "Calgary, Alberta, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/882546879-intermediate-environmental-planner",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-17T05:24:27.255Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Calgary, Alberta, Canada",
-   "fit": "no",
-   "fitWhy": [
-    "asks for 5+ years of experience"
-   ]
-  },
-  {
-   "id": "ecoworks-882546221",
-   "title": "Summer Student - Climate Change Response & Sustainability",
-   "org": "Halton Region",
-   "location": "Oakville, Ontario, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/882546221-summer-student-climate-change-response-sustainability",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-17T05:24:27.255Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Contract · Oakville, Ontario, Canada",
-   "fit": "no",
-   "fitWhy": [
-    "only open to current students",
-    "asks for Ontario College of Teachers certification (you're still working on it)"
-   ]
-  },
-  {
-   "id": "ecoworks-882545992",
-   "title": "Summer Student - Wastewater Collections Stations",
-   "org": "Halton Region",
-   "location": "Moncton, New Brunswick, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/882545992-summer-student-wastewater-collections-stations",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-17T05:24:27.255Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Internship · Moncton, New Brunswick, Canada",
-   "fit": "no",
-   "fitWhy": [
-    "only open to current students",
-    "asks for Ontario College of Teachers certification (you're still working on it)"
-   ]
-  },
-  {
-   "id": "ecoworks-882545991",
-   "title": "Summer Student - Water Resources Planning",
-   "org": "Halton Region",
-   "location": "Oakville, Ontario, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/882545991-summer-student-water-resources-planning",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-17T05:24:27.255Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Internship · Oakville, Ontario, Canada",
-   "fit": "no",
-   "fitWhy": [
-    "only open to current students",
-    "asks for Ontario College of Teachers certification (you're still working on it)"
-   ]
-  },
-  {
-   "id": "ecoworks-882545096",
-   "title": "Consultant, Ecologist",
-   "org": "ERM",
-   "location": "Vancouver, British Columbia, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/882545096-consultant-ecologist",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-17T05:24:27.255Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Vancouver, British Columbia, Canada",
-   "fit": "no",
-   "fitWhy": [
-    "asks for RPF (registered forester) status"
-   ]
-  },
-  {
-   "id": "ecoworks-882545095",
-   "title": "Consulting Associate, Ecologist",
-   "org": "ERM",
-   "location": "Vancouver, British Columbia, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/882545095-consulting-associate-ecologist",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-17T05:24:27.255Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Vancouver, British Columbia, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-882545094",
-   "title": "Intermediate Vegetation & Wetland Ecologist",
-   "org": "AJM Environmental",
-   "location": "Calgary, Alberta, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/882545094-intermediate-vegetation-wetland-ecologist",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-17T05:24:27.255Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Calgary, Alberta, Canada",
-   "fit": "no",
-   "fitWhy": [
-    "asks for P.Ag (agrologist) registration",
-    "asks for 5+ years of experience"
-   ]
-  },
-  {
-   "id": "ecoworks-881264361",
-   "title": "Quantitative Hydrogeologist (Modelling Specialist)",
-   "org": "True Environmental",
-   "location": "Remote (Saskatoon, SK, CA)",
-   "remote": "remote",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "C$ 100k - C$ 150k / year",
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/881264361-quantitative-hydrogeologist-modelling-specialist",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-17T05:24:27.255Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Remote (Saskatoon, SK, CA)",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-880046399",
-   "title": "Wastewater Treatment Operator",
-   "org": "Dexterra",
-   "location": "Nunavut, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/880046399-wastewater-treatment-operator",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-17T05:24:27.255Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Nunavut, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-880032323",
-   "title": "Early Professional - Vegetation and Wetlands Ecologist",
-   "org": "WSP",
-   "location": "Saskatoon, Saskatchewan, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/880032323-early-professional-vegetation-and-wetlands-ecologist",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-17T05:24:27.255Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Saskatoon, Saskatchewan, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-655051159",
-   "title": "Advisor, Water and Wastewater Strategic Infrastructure Planning",
-   "org": "Regional Municipality of Peel",
-   "location": "Brampton, Ontario, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/655051159-advisor-water-and-wastewater-strategic-infrastructure-planning",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-17T05:24:27.255Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Contract · Brampton, Ontario, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-880032324",
-   "title": "EMIE Calg - Veg & Wetland Ecologist",
-   "org": "Klohn Crippen Berger",
-   "location": "Calgary, Alberta, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/880032324-emie-calg-veg-wetland-ecologist",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-17T05:24:27.255Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Calgary, Alberta, Canada",
-   "fit": "no",
-   "fitWhy": [
-    "asks for 6+ years of experience"
    ]
   },
   {
@@ -1756,52 +1779,6 @@
    ]
   },
   {
-   "id": "Job Bank Canada-id=650615476451354326",
-   "title": "educational assistant",
-   "org": "Lethbridge School Division",
-   "location": "Lethbridge (AB)",
-   "remote": "unknown",
-   "salaryMin": 52541,
-   "salaryMax": 57970,
-   "salaryText": "$25.26 to $27.87 hourly",
-   "category": "education",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50941926",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-17T00:00:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
-   "fit": "check",
-   "fitWhy": [
-    "school boards usually ask for an EA / ECE college certificate"
-   ]
-  },
-  {
-   "id": "Job Bank Canada-id=221911",
-   "title": "medical laboratory assistant",
-   "org": "Horizon Health Network",
-   "location": "Saint John (NB)",
-   "remote": "unknown",
-   "salaryMin": 57533,
-   "salaryMax": 61173,
-   "salaryText": "$27.66 to $29.41 hourly",
-   "category": "research",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50941790",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-17T00:00:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
-   "fit": "yes",
-   "fitWhy": [
-    "lab work — like your hospital lab job"
-   ]
-  },
-  {
    "id": "uoft-609091317",
    "title": "Laboratory Technician",
    "org": "University of Toronto",
@@ -1940,6 +1917,52 @@
    ]
   },
   {
+   "id": "ecoworks-876276388",
+   "title": "Intermediate Environmental Scientist / Risk Assessor",
+   "org": "Clear-Site Solutions",
+   "location": "Remote (Calgary, Alberta, Canada)",
+   "remote": "remote",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "C$ 85k - C$ 110k / year",
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/876276388-intermediate-environmental-scientist-risk-assessor",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-16T12:26:35.877Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Remote (Calgary, Alberta, Canada)",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-880088188",
+   "title": "Junior Environmental Scientist / Technician",
+   "org": "AJM Environmental",
+   "location": "Calgary, Alberta, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/880088188-junior-environmental-scientist-technician",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-16T12:26:35.877Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Contract · Calgary, Alberta, Canada",
+   "fit": "no",
+   "fitWhy": [
+    "asks for P.Ag (agrologist) registration"
+   ]
+  },
+  {
    "id": "adzuna-6006942500",
    "title": "Lab Technician (6 Month Contract)",
    "org": "P&H Milling Group, a div of P&H, Ltd",
@@ -1967,7 +1990,7 @@
    "title": "Research Coordinator",
    "org": "Hamilton Health Sciences",
    "location": "Hamilton region, Ontario",
-   "remote": "hybrid",
+   "remote": "unknown",
    "salaryMin": null,
    "salaryMax": null,
    "salaryText": null,
@@ -1978,80 +2001,11 @@
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Monday to Friday, occasional flexibility may be required to support the enrollment of eligible patients. This position is onsite at Hamilton General Hospital. Regular in-person presence in the Intensive Care Unit (ICU) is required to support screening, consent, and enrollment activities. This position is not eligible for remote or hybrid work arrangements. This position is temporary until January 2028. About Research-Funded Positions: This opportunity is supported through dedicated external spo…",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "adzuna-6006177320",
-   "title": "Consultant, Environmental Geochemist",
-   "org": "ERM",
-   "location": "Toronto, Ontario",
-   "remote": "remote",
-   "salaryMin": 73100,
-   "salaryMax": 94300,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://www.adzuna.ca/details/6006177320?utm_medium=api&utm_source=cc077b69",
-   "source": "Adzuna",
-   "posted": "2026-12-16T05:29:54Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Turn complex geochemical data into meaningful environmental solutions that shape the future of water management. ERM is seeking an experienced Consultant, Environmental Geochemist to join our Geochemistry team in Toronto, Ontario , with remote work options available. This is a full-time, permanent position offering the opportunity to contribute to major environmental projects, strengthen your technical expertise, and influence water management strategies across Canada's mining and oil and gas s…",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-876276388",
-   "title": "Intermediate Environmental Scientist / Risk Assessor",
-   "org": "Clear-Site Solutions",
-   "location": "Remote (Calgary, Alberta, Canada)",
-   "remote": "remote",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "C$ 85k - C$ 110k / year",
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/876276388-intermediate-environmental-scientist-risk-assessor",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-16T05:24:27.255Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
    "tenure": "unknown",
-   "summary": "Full-time · Remote (Calgary, Alberta, Canada)",
+   "summary": "The Research Coordinator manages the day-to-day conduct of several critical care studies, from start-up through recruitment, follow-up and close-out, including clinical trials, observational studies, and qualitative research, and provides project management for the ICU survivorship research program. Participant recruitment is central to this role\\: study funding depends on enrolment, and the coordinator is responsible for finding, approaching and enrolling eligible patients in the ICU. A typica…",
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-880088188",
-   "title": "Junior Environmental Scientist / Technician",
-   "org": "AJM Environmental",
-   "location": "Calgary, Alberta, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/880088188-junior-environmental-scientist-technician",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-16T05:24:27.255Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Contract · Calgary, Alberta, Canada",
-   "fit": "no",
-   "fitWhy": [
-    "asks for P.Ag (agrologist) registration"
    ]
   },
   {
@@ -2277,7 +2231,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/877498117-climate-change-co-op-student",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-15T05:24:27.255Z",
+   "posted": "2026-12-15T12:26:35.877Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -2300,7 +2254,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/877491104-25217-spi-waste-management-recycling",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-15T05:24:27.255Z",
+   "posted": "2026-12-15T12:26:35.877Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -2323,7 +2277,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/877491103-25216-nvi-waste-management-recycling",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-15T05:24:27.255Z",
+   "posted": "2026-12-15T12:26:35.877Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
