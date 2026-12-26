@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-26T13:24:40.579Z",
- "count": 109,
+ "generated": "2026-12-26T22:01:39.154Z",
+ "count": 105,
  "sources": [
   {
    "id": "jobbank-ca",
    "name": "Job Bank Canada",
-   "raw": 190,
+   "raw": 107,
    "state": "ok",
-   "message": "Fetched 190 raw postings this run.",
-   "kept": 5
+   "message": "Fetched 107 raw postings this run.",
+   "kept": 2
   },
   {
    "id": "adzuna-ca",
    "name": "Adzuna",
-   "raw": 247,
+   "raw": 248,
    "state": "ok",
-   "message": "Fetched 247 raw postings this run.",
+   "message": "Fetched 248 raw postings this run.",
    "kept": 10
   },
   {
@@ -104,7 +104,7 @@
    "raw": 90,
    "state": "ok",
    "message": "Fetched 90 raw postings this run.",
-   "kept": 19
+   "kept": 18
   }
  ],
  "jobs": [
@@ -198,6 +198,30 @@
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-898836105",
+   "title": "Environmental Field Technician",
+   "org": "GEO Morphix Ltd.",
+   "location": "Almonte, Ontario, Canada",
+   "remote": "unknown",
+   "salaryMin": 49920,
+   "salaryMax": 66560,
+   "salaryText": "C$ 24 - C$ 32 / hour",
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/898836105-environmental-field-technician",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-24T21:59:18.010Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Almonte, Ontario, Canada",
+   "fit": "yes",
+   "fitWhy": [
+    "uses GIS — you have ArcGIS / QGIS",
+    "water / stream monitoring — you have OBBN training"
    ]
   },
   {
@@ -689,145 +713,6 @@
    ]
   },
   {
-   "id": "ecoworks-898836105",
-   "title": "Environmental Field Technician",
-   "org": "GEO Morphix Ltd.",
-   "location": "Almonte, Ontario, Canada",
-   "remote": "unknown",
-   "salaryMin": 49920,
-   "salaryMax": 66560,
-   "salaryText": "C$ 24 - C$ 32 / hour",
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/898836105-environmental-field-technician",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-24T13:22:42.938Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Almonte, Ontario, Canada",
-   "fit": "yes",
-   "fitWhy": [
-    "uses GIS — you have ArcGIS / QGIS",
-    "water / stream monitoring — you have OBBN training"
-   ]
-  },
-  {
-   "id": "ecoworks-898675367",
-   "title": "Systems Ecologist - Intern",
-   "org": "ESSA TECHNOLOGIES LTD.",
-   "location": "Vancouver, British Columbia, Canada",
-   "remote": "unknown",
-   "salaryMin": 52000,
-   "salaryMax": 72800,
-   "salaryText": "C$ 25 - C$ 35 / hour",
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/898675367-systems-ecologist-intern",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-24T13:22:42.938Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Internship · Vancouver, British Columbia, Canada",
-   "fit": "no",
-   "fitWhy": [
-    "only open to current students"
-   ]
-  },
-  {
-   "id": "ecoworks-545713849",
-   "title": "Technical Consultant I, Environmental Scientist",
-   "org": "Worley",
-   "location": "Calgary, Alberta, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/545713849-technical-consultant-i-environmental-scientist",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-24T13:22:42.938Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Calgary, Alberta, Canada",
-   "fit": "yes",
-   "fitWhy": [
-    "uses GIS — you have ArcGIS / QGIS"
-   ]
-  },
-  {
-   "id": "Job Bank Canada-id=3749606",
-   "title": "arborist",
-   "org": "Tip Top Tree Service Ltd",
-   "location": "Victoria (BC)",
-   "remote": "unknown",
-   "salaryMin": 79872,
-   "salaryMax": 83200,
-   "salaryText": "$38.40 to $40.00 hourly (to be negotiated)",
-   "category": "environmental",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50986973",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-24T06:17:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
-   "fit": "no",
-   "fitWhy": [
-    "asks for 5+ years of experience"
-   ]
-  },
-  {
-   "id": "Job Bank Canada-id=1569251",
-   "title": "medical laboratory assistant",
-   "org": "Saskatchewan Health Authority",
-   "location": "Shellbrook (SK)",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "Pay Band 11 $23.37 to $25.04 (3 step range)",
-   "category": "research",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50986852",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-24T06:00:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
-   "fit": "yes",
-   "fitWhy": [
-    "lab work — like your hospital lab job"
-   ]
-  },
-  {
-   "id": "Job Bank Canada-id=3749827",
-   "title": "landscape horticulturist",
-   "org": "Justine Therrien Services paysagers",
-   "location": "Saint-Thomas (QC)",
-   "remote": "unknown",
-   "salaryMin": 39520,
-   "salaryMax": 54080,
-   "salaryText": "$19.00 to $26.00 hourly (to be negotiated)",
-   "category": "environmental",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50986136",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-24T04:01:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
-   "fit": "check",
-   "fitWhy": [
-    "asks for 3 years of experience — count your lab, GIS and field years"
-   ]
-  },
-  {
    "id": "adzuna-6019411854",
    "title": "Part-Time High School Math & Science Teacher/Tutor",
    "org": "Oxford Learning Centres, Inc.",
@@ -851,72 +736,49 @@
    ]
   },
   {
-   "id": "ecoworks-896457163",
-   "title": "Wildlife Biologist (Intermediate)",
-   "org": "Associated Engineering",
+   "id": "ecoworks-898675367",
+   "title": "Systems Ecologist - Intern",
+   "org": "ESSA TECHNOLOGIES LTD.",
    "location": "Vancouver, British Columbia, Canada",
+   "remote": "unknown",
+   "salaryMin": 52000,
+   "salaryMax": 72800,
+   "salaryText": "C$ 25 - C$ 35 / hour",
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/898675367-systems-ecologist-intern",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-23T21:59:18.010Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Internship · Vancouver, British Columbia, Canada",
+   "fit": "no",
+   "fitWhy": [
+    "only open to current students"
+   ]
+  },
+  {
+   "id": "ecoworks-545713849",
+   "title": "Technical Consultant I, Environmental Scientist",
+   "org": "Worley",
+   "location": "Calgary, Alberta, Canada",
    "remote": "unknown",
    "salaryMin": null,
    "salaryMax": null,
    "salaryText": null,
    "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/896457163-wildlife-biologist-intermediate",
+   "url": "https://ecoworks.eco.ca/jobs/545713849-technical-consultant-i-environmental-scientist",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-23T13:22:42.938Z",
+   "posted": "2026-12-23T21:59:18.010Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
    "tenure": "unknown",
-   "summary": "Full-time · Vancouver, British Columbia, Canada",
-   "fit": "no",
+   "summary": "Full-time · Calgary, Alberta, Canada",
+   "fit": "yes",
    "fitWhy": [
-    "asks for 5+ years of experience"
-   ]
-  },
-  {
-   "id": "ecoworks-901884818",
-   "title": "Embodied Carbon Analyst, Carbon Services",
-   "org": "Stok",
-   "location": "Remote (Vancouver, British Columbia, Canada)",
-   "remote": "remote",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/901884818-embodied-carbon-analyst-carbon-services",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-23T13:22:42.938Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Remote (Vancouver, British Columbia, Canada)",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-901884819",
-   "title": "Embodied Carbon Analysis Internship",
-   "org": "Stok",
-   "location": "Remote (Vancouver, British Columbia, Canada)",
-   "remote": "remote",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/901884819-embodied-carbon-analysis-internship",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-23T13:22:42.938Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Internship · Remote (Vancouver, British Columbia, Canada)",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+    "uses GIS — you have ArcGIS / QGIS"
    ]
   },
   {
@@ -960,6 +822,237 @@
    "vehicleRequired": false,
    "tenure": "unknown",
    "summary": "Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world's most complex challenges and build legacies for future generations. There has never been a better time to be at AECOM. With accelerating infr…",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-896457163",
+   "title": "Wildlife Biologist (Intermediate)",
+   "org": "Associated Engineering",
+   "location": "Vancouver, British Columbia, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/896457163-wildlife-biologist-intermediate",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-22T21:59:18.010Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Vancouver, British Columbia, Canada",
+   "fit": "no",
+   "fitWhy": [
+    "asks for 5+ years of experience"
+   ]
+  },
+  {
+   "id": "ecoworks-901884818",
+   "title": "Embodied Carbon Analyst, Carbon Services",
+   "org": "Stok",
+   "location": "Remote (Vancouver, British Columbia, Canada)",
+   "remote": "remote",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/901884818-embodied-carbon-analyst-carbon-services",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-22T21:59:18.010Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Remote (Vancouver, British Columbia, Canada)",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-901884819",
+   "title": "Embodied Carbon Analysis Internship",
+   "org": "Stok",
+   "location": "Remote (Vancouver, British Columbia, Canada)",
+   "remote": "remote",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/901884819-embodied-carbon-analysis-internship",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-22T21:59:18.010Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Internship · Remote (Vancouver, British Columbia, Canada)",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-898816213",
+   "title": "Sustainability Specialist",
+   "org": "AtkinsRealis",
+   "location": "Toronto, Ontario, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/898816213-sustainability-specialist",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-22T21:59:18.010Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Toronto, Ontario, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "asks for 3 years of experience — count your lab, GIS and field years"
+   ]
+  },
+  {
+   "id": "ecoworks-896476406",
+   "title": "Junior/Intermediate Environmental Technician",
+   "org": "BluMetric Environmental Inc.",
+   "location": "Sudbury, Ontario, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/896476406-junior-intermediate-environmental-technician",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-22T21:59:18.010Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Sudbury, Ontario, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-896476404",
+   "title": "Environmental Technician",
+   "org": "AtkinsRealis",
+   "location": "Trail, British Columbia, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/896476404-environmental-technician",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-22T21:59:18.010Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Trail, British Columbia, Canada",
+   "fit": "yes",
+   "fitWhy": [
+    "lab work — like your hospital lab job"
+   ]
+  },
+  {
+   "id": "ecoworks-896465807",
+   "title": "Consulting Associate, Hydrologist",
+   "org": "ERM",
+   "location": "Vancouver, British Columbia, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/896465807-consulting-associate-hydrologist",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-22T21:59:18.010Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Vancouver, British Columbia, Canada",
+   "fit": "yes",
+   "fitWhy": [
+    "uses GIS — you have ArcGIS / QGIS",
+    "water / stream monitoring — you have OBBN training"
+   ]
+  },
+  {
+   "id": "ecoworks-509445550",
+   "title": "Associate Technical Consultant, Environmental Scientist",
+   "org": "Worley",
+   "location": "Calgary, Alberta, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/509445550-associate-technical-consultant-environmental-scientist",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-22T21:59:18.010Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Calgary, Alberta, Canada",
+   "fit": "no",
+   "fitWhy": [
+    "asks for P.Ag (agrologist) registration"
+   ]
+  },
+  {
+   "id": "ecoworks-893133842",
+   "title": "Principal Technical Consultant, Environmental Scientist",
+   "org": "Worley",
+   "location": "Calgary, Alberta, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/893133842-principal-technical-consultant-environmental-scientist",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-22T21:59:18.010Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Calgary, Alberta, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-893133843",
+   "title": "Experienced Environmental Technician",
+   "org": "WSP",
+   "location": "London, Ontario, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/893133843-experienced-environmental-technician",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-22T21:59:18.010Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · London, Ontario, Canada",
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
@@ -1010,237 +1103,6 @@
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first",
     "French / bilingual — a plus for you"
-   ]
-  },
-  {
-   "id": "ecoworks-898816213",
-   "title": "Sustainability Specialist",
-   "org": "AtkinsRealis",
-   "location": "Toronto, Ontario, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/898816213-sustainability-specialist",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-22T13:22:42.938Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Toronto, Ontario, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "asks for 3 years of experience — count your lab, GIS and field years"
-   ]
-  },
-  {
-   "id": "ecoworks-896476406",
-   "title": "Junior/Intermediate Environmental Technician",
-   "org": "BluMetric Environmental Inc.",
-   "location": "Sudbury, Ontario, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/896476406-junior-intermediate-environmental-technician",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-22T13:22:42.938Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Sudbury, Ontario, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-896476404",
-   "title": "Environmental Technician",
-   "org": "AtkinsRealis",
-   "location": "Trail, British Columbia, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/896476404-environmental-technician",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-22T13:22:42.938Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Trail, British Columbia, Canada",
-   "fit": "yes",
-   "fitWhy": [
-    "lab work — like your hospital lab job"
-   ]
-  },
-  {
-   "id": "ecoworks-896465807",
-   "title": "Consulting Associate, Hydrologist",
-   "org": "ERM",
-   "location": "Vancouver, British Columbia, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/896465807-consulting-associate-hydrologist",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-22T13:22:42.938Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Vancouver, British Columbia, Canada",
-   "fit": "yes",
-   "fitWhy": [
-    "uses GIS — you have ArcGIS / QGIS",
-    "water / stream monitoring — you have OBBN training"
-   ]
-  },
-  {
-   "id": "ecoworks-509445550",
-   "title": "Associate Technical Consultant, Environmental Scientist",
-   "org": "Worley",
-   "location": "Calgary, Alberta, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/509445550-associate-technical-consultant-environmental-scientist",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-22T13:22:42.938Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Calgary, Alberta, Canada",
-   "fit": "no",
-   "fitWhy": [
-    "asks for P.Ag (agrologist) registration"
-   ]
-  },
-  {
-   "id": "ecoworks-893133842",
-   "title": "Principal Technical Consultant, Environmental Scientist",
-   "org": "Worley",
-   "location": "Calgary, Alberta, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/893133842-principal-technical-consultant-environmental-scientist",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-22T13:22:42.938Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Calgary, Alberta, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-893133843",
-   "title": "Experienced Environmental Technician",
-   "org": "WSP",
-   "location": "London, Ontario, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/893133843-experienced-environmental-technician",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-22T13:22:42.938Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · London, Ontario, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-568244512",
-   "title": "Intermediate Environmental Planner",
-   "org": "Stantec",
-   "location": "Edmonton, Alberta, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/568244512-intermediate-environmental-planner",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-22T13:22:42.938Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Edmonton, Alberta, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-893133844",
-   "title": "Environmental Technician",
-   "org": "Alamos Gold Inc.",
-   "location": "Dubreuilville, Ontario, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/893133844-environmental-technician",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-22T13:22:42.938Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Dubreuilville, Ontario, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-893055698",
-   "title": "Early Professional, Hydrologist",
-   "org": "WSP",
-   "location": "Calgary, Alberta, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/893055698-early-professional-hydrologist",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-22T13:22:42.938Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Calgary, Alberta, Canada",
-   "fit": "yes",
-   "fitWhy": [
-    "uses GIS — you have ArcGIS / QGIS"
    ]
   },
   {
@@ -1316,7 +1178,7 @@
   },
   {
    "id": "goodwork-77177",
-   "title": "Animal Care Staff",
+   "title": "Animal Care Team Member",
    "org": "Cochrane Polar Bear Habitat, Cochrane",
    "location": "Northern Ontario",
    "remote": "unknown",
@@ -1336,6 +1198,98 @@
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first",
     "French / bilingual — a plus for you"
+   ]
+  },
+  {
+   "id": "ecoworks-568244512",
+   "title": "Intermediate Environmental Planner",
+   "org": "Stantec",
+   "location": "Edmonton, Alberta, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/568244512-intermediate-environmental-planner",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-21T21:59:18.010Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Edmonton, Alberta, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-893133844",
+   "title": "Environmental Technician",
+   "org": "Alamos Gold Inc.",
+   "location": "Dubreuilville, Ontario, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/893133844-environmental-technician",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-21T21:59:18.010Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Dubreuilville, Ontario, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-893055698",
+   "title": "Early Professional, Hydrologist",
+   "org": "WSP",
+   "location": "Calgary, Alberta, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/893055698-early-professional-hydrologist",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-21T21:59:18.010Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Calgary, Alberta, Canada",
+   "fit": "yes",
+   "fitWhy": [
+    "uses GIS — you have ArcGIS / QGIS"
+   ]
+  },
+  {
+   "id": "ecoworks-891564327",
+   "title": "Sr. Sustainability Specialist",
+   "org": "Maple Leaf Foods Inc.",
+   "location": "Winnipeg, Manitoba, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/891564327-sr-sustainability-specialist",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-21T21:59:18.010Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Winnipeg, Manitoba, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
    ]
   },
   {
@@ -1359,52 +1313,6 @@
    "fit": "yes",
    "fitWhy": [
     "uses GIS — you have ArcGIS / QGIS"
-   ]
-  },
-  {
-   "id": "ecoworks-891564327",
-   "title": "Sr. Sustainability Specialist",
-   "org": "Maple Leaf Foods Inc.",
-   "location": "Winnipeg, Manitoba, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/891564327-sr-sustainability-specialist",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-21T13:22:42.938Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Winnipeg, Manitoba, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-893133845",
-   "title": "Summer Student Environmental Technician",
-   "org": "Triton Environmental Consultants Ltd",
-   "location": "Kamloops, British Columbia, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/893133845-summer-student-environmental-technician",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-21T13:22:42.938Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Internship · Kamloops, British Columbia, Canada",
-   "fit": "no",
-   "fitWhy": [
-    "only open to current students"
    ]
   },
   {
@@ -1524,6 +1432,29 @@
    ]
   },
   {
+   "id": "ecoworks-876276388",
+   "title": "Intermediate Environmental Scientist / Risk Assessor",
+   "org": "Clear-Site Solutions",
+   "location": "Remote (Calgary, Alberta, Canada)",
+   "remote": "remote",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "C$ 85k - C$ 110k / year",
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/876276388-intermediate-environmental-scientist-risk-assessor",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-19T21:59:18.010Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Remote (Calgary, Alberta, Canada)",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
    "id": "workcabin-49174",
    "title": "Conservation Coordinator",
    "org": "Edmonton and Area Land Trust (EALT)",
@@ -1544,29 +1475,6 @@
    "fit": "yes",
    "fitWhy": [
     "restoration field work — like your TRCA season"
-   ]
-  },
-  {
-   "id": "ecoworks-876276388",
-   "title": "Intermediate Environmental Scientist / Risk Assessor",
-   "org": "Clear-Site Solutions",
-   "location": "Remote (Calgary, Alberta, Canada)",
-   "remote": "remote",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "C$ 85k - C$ 110k / year",
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/876276388-intermediate-environmental-scientist-risk-assessor",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-19T13:22:42.938Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Remote (Calgary, Alberta, Canada)",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
    ]
   },
   {
