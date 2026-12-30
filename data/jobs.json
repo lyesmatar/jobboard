@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-30T06:46:34.214Z",
- "count": 100,
+ "generated": "2026-12-30T23:47:49.452Z",
+ "count": 103,
  "sources": [
   {
    "id": "jobbank-ca",
    "name": "Job Bank Canada",
-   "raw": 328,
+   "raw": 366,
    "state": "ok",
-   "message": "Fetched 328 raw postings this run.",
-   "kept": 5
+   "message": "Fetched 366 raw postings this run.",
+   "kept": 8
   },
   {
    "id": "adzuna-ca",
    "name": "Adzuna",
-   "raw": 177,
+   "raw": 197,
    "state": "ok",
-   "message": "Fetched 177 raw postings this run.",
+   "message": "Fetched 197 raw postings this run.",
    "kept": 9
   },
   {
@@ -45,9 +45,9 @@
   {
    "id": "gcjobs",
    "name": "GC Jobs (federal)",
-   "raw": 513,
+   "raw": 516,
    "state": "ok",
-   "message": "Fetched 513 raw postings this run.",
+   "message": "Fetched 516 raw postings this run.",
    "kept": 20
   },
   {
@@ -109,6 +109,98 @@
  ],
  "jobs": [
   {
+   "id": "Job Bank Canada-id=333895",
+   "title": "wastewater treatment operator",
+   "org": "Ville de Québec",
+   "location": "Québec (QC)",
+   "remote": "unknown",
+   "salaryMin": 89939,
+   "salaryMax": 89939,
+   "salaryText": "$43.24 hourly",
+   "category": "environmental",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51016132",
+   "source": "Job Bank Canada",
+   "posted": "2026-12-30T13:00:00Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": null,
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "Job Bank Canada-id=333886",
+   "title": "aquatic biologist",
+   "org": "Ville de Québec",
+   "location": "Québec (QC)",
+   "remote": "unknown",
+   "salaryMin": 73139,
+   "salaryMax": 126655,
+   "salaryText": "$73,139.00 to $126,655.00 annually",
+   "category": "research",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51016130",
+   "source": "Job Bank Canada",
+   "posted": "2026-12-30T13:00:00Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": null,
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "Job Bank Canada-id=4086972",
+   "title": "supply teacher - elementary school",
+   "org": "Northeastern Catholic District School Board",
+   "location": "Englehart (ON)",
+   "remote": "unknown",
+   "salaryMin": 52676,
+   "salaryMax": 120065,
+   "salaryText": "$52,676.00 to $120,065.00 annually",
+   "category": "education",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51015859",
+   "source": "Job Bank Canada",
+   "posted": "2026-12-30T11:00:00Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": null,
+   "fit": "no",
+   "fitWhy": [
+    "Ontario school-board teaching needs OCT certification (you're still working on it)"
+   ]
+  },
+  {
+   "id": "Job Bank Canada-id=1569852",
+   "title": "medical laboratory assistant",
+   "org": "Saskatchewan Health Authority",
+   "location": "Rosthern (SK)",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "Pay Band 11 $23.37 to $25.04 (3 step range)",
+   "category": "research",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51015188",
+   "source": "Job Bank Canada",
+   "posted": "2026-12-30T06:00:00Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": null,
+   "fit": "yes",
+   "fitWhy": [
+    "lab work — like your hospital lab job"
+   ]
+  },
+  {
    "id": "Job Bank Canada-id=10365862054",
    "title": "sustainability officer",
    "org": "Alberta Teachers' Association",
@@ -152,29 +244,6 @@
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "Job Bank Canada-id=1569541",
-   "title": "medical laboratory assistant",
-   "org": "Saskatchewan Health Authority",
-   "location": "Weyburn (SK)",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "Pay Band 11 $23.37 to $25.04 (3 step range)",
-   "category": "research",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51012642",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-29T06:00:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
-   "fit": "yes",
-   "fitWhy": [
-    "lab work — like your hospital lab job"
    ]
   },
   {
@@ -919,77 +988,6 @@
    ]
   },
   {
-   "id": "ecoworks-898836105",
-   "title": "Environmental Field Technician",
-   "org": "GEO Morphix Ltd.",
-   "location": "Almonte, Ontario, Canada",
-   "remote": "unknown",
-   "salaryMin": 49920,
-   "salaryMax": 66560,
-   "salaryText": "C$ 24 - C$ 32 / hour",
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/898836105-environmental-field-technician",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-24T06:44:34.298Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Almonte, Ontario, Canada",
-   "fit": "yes",
-   "fitWhy": [
-    "uses GIS — you have ArcGIS / QGIS",
-    "water / stream monitoring — you have OBBN training"
-   ]
-  },
-  {
-   "id": "ecoworks-898675367",
-   "title": "Systems Ecologist - Intern",
-   "org": "ESSA TECHNOLOGIES LTD.",
-   "location": "Vancouver, British Columbia, Canada",
-   "remote": "unknown",
-   "salaryMin": 52000,
-   "salaryMax": 72800,
-   "salaryText": "C$ 25 - C$ 35 / hour",
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/898675367-systems-ecologist-intern",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-24T06:44:34.298Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Internship · Vancouver, British Columbia, Canada",
-   "fit": "no",
-   "fitWhy": [
-    "only open to current students"
-   ]
-  },
-  {
-   "id": "ecoworks-545713849",
-   "title": "Technical Consultant I, Environmental Scientist",
-   "org": "Worley",
-   "location": "Calgary, Alberta, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/545713849-technical-consultant-i-environmental-scientist",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-24T06:44:34.298Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Calgary, Alberta, Canada",
-   "fit": "yes",
-   "fitWhy": [
-    "uses GIS — you have ArcGIS / QGIS",
-    "water / stream monitoring — you have OBBN training"
-   ]
-  },
-  {
    "id": "adzuna-6019411854",
    "title": "Part-Time High School Math & Science Teacher/Tutor",
    "org": "Oxford Learning Centres, Inc.",
@@ -1013,6 +1011,77 @@
    ]
   },
   {
+   "id": "ecoworks-898836105",
+   "title": "Environmental Field Technician",
+   "org": "GEO Morphix Ltd.",
+   "location": "Almonte, Ontario, Canada",
+   "remote": "unknown",
+   "salaryMin": 49920,
+   "salaryMax": 66560,
+   "salaryText": "C$ 24 - C$ 32 / hour",
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/898836105-environmental-field-technician",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-23T23:45:48.131Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Almonte, Ontario, Canada",
+   "fit": "yes",
+   "fitWhy": [
+    "uses GIS — you have ArcGIS / QGIS",
+    "water / stream monitoring — you have OBBN training"
+   ]
+  },
+  {
+   "id": "ecoworks-898675367",
+   "title": "Systems Ecologist - Intern",
+   "org": "ESSA TECHNOLOGIES LTD.",
+   "location": "Vancouver, British Columbia, Canada",
+   "remote": "unknown",
+   "salaryMin": 52000,
+   "salaryMax": 72800,
+   "salaryText": "C$ 25 - C$ 35 / hour",
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/898675367-systems-ecologist-intern",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-23T23:45:48.131Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Internship · Vancouver, British Columbia, Canada",
+   "fit": "no",
+   "fitWhy": [
+    "only open to current students"
+   ]
+  },
+  {
+   "id": "ecoworks-545713849",
+   "title": "Technical Consultant I, Environmental Scientist",
+   "org": "Worley",
+   "location": "Calgary, Alberta, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/545713849-technical-consultant-i-environmental-scientist",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-23T23:45:48.131Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Calgary, Alberta, Canada",
+   "fit": "yes",
+   "fitWhy": [
+    "uses GIS — you have ArcGIS / QGIS",
+    "water / stream monitoring — you have OBBN training"
+   ]
+  },
+  {
    "id": "ecoworks-906987341",
    "title": "Division Assistant (Water and Wastewater Services)",
    "org": "Region of Waterloo",
@@ -1024,7 +1093,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/906987341-division-assistant-water-and-wastewater-services",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-23T06:44:34.298Z",
+   "posted": "2026-12-23T23:45:48.131Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -1047,7 +1116,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/896457163-wildlife-biologist-intermediate",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-23T06:44:34.298Z",
+   "posted": "2026-12-23T23:45:48.131Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -1070,7 +1139,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/901884818-embodied-carbon-analyst-carbon-services",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-23T06:44:34.298Z",
+   "posted": "2026-12-23T23:45:48.131Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -1093,7 +1162,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/901884819-embodied-carbon-analysis-internship",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-23T06:44:34.298Z",
+   "posted": "2026-12-23T23:45:48.131Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -1116,7 +1185,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/898816213-sustainability-specialist",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-23T06:44:34.298Z",
+   "posted": "2026-12-23T23:45:48.131Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -1139,7 +1208,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/896476406-junior-intermediate-environmental-technician",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-23T06:44:34.298Z",
+   "posted": "2026-12-23T23:45:48.131Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -1162,7 +1231,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/896476404-environmental-technician",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-23T06:44:34.298Z",
+   "posted": "2026-12-23T23:45:48.131Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -1185,7 +1254,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/896465807-consulting-associate-hydrologist",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-23T06:44:34.298Z",
+   "posted": "2026-12-23T23:45:48.131Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
