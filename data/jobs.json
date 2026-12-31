@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-31T06:44:38.941Z",
- "count": 99,
+ "generated": "2026-12-31T19:59:15.360Z",
+ "count": 100,
  "sources": [
   {
    "id": "jobbank-ca",
    "name": "Job Bank Canada",
-   "raw": 365,
+   "raw": 314,
    "state": "ok",
-   "message": "Fetched 365 raw postings this run.",
-   "kept": 8
+   "message": "Fetched 314 raw postings this run.",
+   "kept": 6
   },
   {
    "id": "adzuna-ca",
    "name": "Adzuna",
-   "raw": 185,
+   "raw": 200,
    "state": "ok",
-   "message": "Fetched 185 raw postings this run.",
-   "kept": 8
+   "message": "Fetched 200 raw postings this run.",
+   "kept": 10
   },
   {
    "id": "workcabin",
@@ -29,9 +29,9 @@
   {
    "id": "city-of-toronto",
    "name": "City of Toronto",
-   "raw": 71,
+   "raw": 76,
    "state": "ok",
-   "message": "Fetched 71 raw postings this run.",
+   "message": "Fetched 76 raw postings this run.",
    "kept": 4
   },
   {
@@ -45,18 +45,18 @@
   {
    "id": "gcjobs",
    "name": "GC Jobs (federal)",
-   "raw": 516,
+   "raw": 517,
    "state": "ok",
-   "message": "Fetched 516 raw postings this run.",
-   "kept": 20
+   "message": "Fetched 517 raw postings this run.",
+   "kept": 22
   },
   {
    "id": "toronto-zoo",
    "name": "Toronto Zoo",
-   "raw": 12,
+   "raw": 11,
    "state": "ok",
-   "message": "Fetched 12 raw postings this run.",
-   "kept": 11
+   "message": "Fetched 11 raw postings this run.",
+   "kept": 10
   },
   {
    "id": "ontario-public-service",
@@ -108,6 +108,121 @@
   }
  ],
  "jobs": [
+  {
+   "id": "gcjobs-2466089",
+   "title": "Student Summer Employment - Fundy National Park - Resource Conservation",
+   "org": "Parks Canada - New Brunswick Field Unit",
+   "location": "Alma (New Brunswick)",
+   "remote": "unknown",
+   "salaryMin": 36109,
+   "salaryMax": 57574,
+   "salaryText": "$17.36 to $27.68 per hour (Salary to be determined based on the level of education required by the student employment categories and the completed current academic level.)",
+   "category": "environmental",
+   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2466089&toggleLanguage=en",
+   "source": "GC Jobs (federal)",
+   "posted": "2026-12-31T19:58:54.621Z",
+   "closingDate": "2027-02-03",
+   "stillOpen": true,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Parks Canada - New Brunswick Field Unit · English essential · $17.36 to $27.68 per hour (Salary to be determined based on the level of education required by the student employment categories and the completed current academic level.)",
+   "fit": "no",
+   "fitWhy": [
+    "only open to current students"
+   ]
+  },
+  {
+   "id": "gcjobs-2496702",
+   "title": "Summer Research Assistant",
+   "org": "Agriculture and Agri-Food Canada - Science and Technology Branch",
+   "location": "Charlottetown (Prince Edward Island)",
+   "remote": "unknown",
+   "salaryMin": 36920,
+   "salaryMax": 79830,
+   "salaryText": "$17.75 to $38.38 per hour (Varies as per the level of education and experience.)",
+   "category": "research",
+   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2496702&toggleLanguage=en",
+   "source": "GC Jobs (federal)",
+   "posted": "2026-12-31T19:58:51.239Z",
+   "closingDate": "2027-01-11",
+   "stillOpen": true,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Agriculture and Agri-Food Canada - Science and Technology Branch · English essential · $17.75 to $38.38 per hour (Varies as per the level of education and experience.)",
+   "fit": "no",
+   "fitWhy": [
+    "only open to current students"
+   ]
+  },
+  {
+   "id": "adzuna-6026671954",
+   "title": "Restoration Technician",
+   "org": "GTA Concepts",
+   "location": "Burlington, Halton",
+   "remote": "unknown",
+   "salaryMin": 47840,
+   "salaryMax": 56160,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.adzuna.ca/land/ad/6026671954?se=XvP_dFQF8hGNgcpXESgjaQ&utm_medium=api&utm_source=cc077b69&v=5C2DA0C056B1318CF2A834EFB2513C03D61F0F61",
+   "source": "Adzuna",
+   "posted": "2026-12-31T12:21:06Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "permanent",
+   "summary": "Job Description Job Description Restoration Technician Burlington, Ontario | Full-time, permanent | $23–$27 per hour to start - Benefits Enjoy hands-on work and want to build your skills in property restoration? Join a small, supportive team helping homeowners and businesses recover after water, fire and other property damage. The Technician will work alongside an experienced Lead and another Technician. Water restoration is the main focus, with fire cleanup, mould remediation, controlled demol…",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "adzuna-6026511025",
+   "title": "Environmental Laborers/Technicians (Night Shift)",
+   "org": "Clean Harbors",
+   "location": "Guelph, Wellington region",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.adzuna.ca/details/6026511025?utm_medium=api&utm_source=cc077b69",
+   "source": "Adzuna",
+   "posted": "2026-12-31T08:00:11Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Clean Harbors is seeking Environmental Laborers/Technicians to join our safety-conscious team at our customer facility in Windsor, ON ! These positions will support operations at our customer site by performing a variety of tasks associated with transporting and disposal of hazardous and non-hazardous waste materials. The successful candidate will play an important role in maintaining a safe, clean, and compliant work environment while delivering reliable service to our customers. Schedule: Rot…",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "Job Bank Canada-id=3736309",
+   "title": "day camp counsellor - recreation",
+   "org": "Township of Wellington North",
+   "location": "Kenilworth (ON)",
+   "remote": "unknown",
+   "salaryMin": 39666,
+   "salaryMax": 39666,
+   "salaryText": "$19.07 hourly",
+   "category": "education",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51017623",
+   "source": "Job Bank Canada",
+   "posted": "2026-12-31T06:50:00Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": null,
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
   {
    "id": "Job Bank Canada-id=333895",
    "title": "wastewater treatment operator",
@@ -247,52 +362,6 @@
    ]
   },
   {
-   "id": "Job Bank Canada-id=ffeee904-d8cc-4d32-a67b-f1d41e",
-   "title": "biologist",
-   "org": "Agence de mise en valeur des forets privees des appalaches",
-   "location": "Lac-Etchemin (QC)",
-   "remote": "unknown",
-   "salaryMin": 61360,
-   "salaryMax": 115274,
-   "salaryText": "$29.50 to $55.42 hourly",
-   "category": "research",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51012372",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-29T05:00:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "Job Bank Canada-id=2246307",
-   "title": "environmental geologist",
-   "org": "GEMTEC Consulting Engineers and Scientists Limited",
-   "location": "Mississauga (ON)",
-   "remote": "unknown",
-   "salaryMin": 72030,
-   "salaryMax": 208000,
-   "salaryText": "$34.63 to $100.00 hourly",
-   "category": "environmental",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51012430",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-29T05:00:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
-   "fit": "no",
-   "fitWhy": [
-    "asks for a P.Eng / EIT engineering licence"
-   ]
-  },
-  {
    "id": "goodwork-77191",
    "title": "Eco-friendly gardening",
    "org": "Mid-April to late July..., Peterborough",
@@ -333,29 +402,6 @@
    "vehicleRequired": false,
    "tenure": "unknown",
    "summary": "full-time · Guelph Tool Library, Guelph · Ontario",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "Job Bank Canada-id=10365506855",
-   "title": "restoration technician",
-   "org": "Emdecon Inc.",
-   "location": "Ottawa (ON)",
-   "remote": "unknown",
-   "salaryMin": 52000,
-   "salaryMax": 62400,
-   "salaryText": "$25.00 to $30.00 hourly",
-   "category": "environmental",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51011928",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-28T21:00:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
@@ -520,6 +566,192 @@
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-898836105",
+   "title": "Environmental Field Technician",
+   "org": "GEO Morphix Ltd.",
+   "location": "Almonte, Ontario, Canada",
+   "remote": "unknown",
+   "salaryMin": 49920,
+   "salaryMax": 66560,
+   "salaryText": "C$ 24 - C$ 32 / hour",
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/898836105-environmental-field-technician",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-24T19:57:17.715Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Almonte, Ontario, Canada",
+   "fit": "yes",
+   "fitWhy": [
+    "uses GIS — you have ArcGIS / QGIS",
+    "water / stream monitoring — you have OBBN training"
+   ]
+  },
+  {
+   "id": "ecoworks-898675367",
+   "title": "Systems Ecologist - Intern",
+   "org": "ESSA TECHNOLOGIES LTD.",
+   "location": "Vancouver, British Columbia, Canada",
+   "remote": "unknown",
+   "salaryMin": 52000,
+   "salaryMax": 72800,
+   "salaryText": "C$ 25 - C$ 35 / hour",
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/898675367-systems-ecologist-intern",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-24T19:57:17.715Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Internship · Vancouver, British Columbia, Canada",
+   "fit": "no",
+   "fitWhy": [
+    "only open to current students"
+   ]
+  },
+  {
+   "id": "ecoworks-545713849",
+   "title": "Technical Consultant I, Environmental Scientist",
+   "org": "Worley",
+   "location": "Calgary, Alberta, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/545713849-technical-consultant-i-environmental-scientist",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-24T19:57:17.715Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Calgary, Alberta, Canada",
+   "fit": "yes",
+   "fitWhy": [
+    "uses GIS — you have ArcGIS / QGIS",
+    "water / stream monitoring — you have OBBN training"
+   ]
+  },
+  {
+   "id": "ecoworks-906987341",
+   "title": "Division Assistant (Water and Wastewater Services)",
+   "org": "Region of Waterloo",
+   "location": "Kitchener, Ontario, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/906987341-division-assistant-water-and-wastewater-services",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-24T19:57:17.715Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Contract · Kitchener, Ontario, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "asks for 3 years of experience — count your lab, GIS and field years"
+   ]
+  },
+  {
+   "id": "ecoworks-896457163",
+   "title": "Wildlife Biologist (Intermediate)",
+   "org": "Associated Engineering",
+   "location": "Vancouver, British Columbia, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/896457163-wildlife-biologist-intermediate",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-24T19:57:17.715Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Vancouver, British Columbia, Canada",
+   "fit": "no",
+   "fitWhy": [
+    "asks for 5+ years of experience"
+   ]
+  },
+  {
+   "id": "ecoworks-901884818",
+   "title": "Embodied Carbon Analyst, Carbon Services",
+   "org": "Stok",
+   "location": "Remote (Vancouver, British Columbia, Canada)",
+   "remote": "remote",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/901884818-embodied-carbon-analyst-carbon-services",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-24T19:57:17.715Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Remote (Vancouver, British Columbia, Canada)",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-901884819",
+   "title": "Embodied Carbon Analysis Internship",
+   "org": "Stok",
+   "location": "Remote (Vancouver, British Columbia, Canada)",
+   "remote": "remote",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/901884819-embodied-carbon-analysis-internship",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-24T19:57:17.715Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "temporary",
+   "summary": "Internship · Remote (Vancouver, British Columbia, Canada)",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
+   "id": "ecoworks-898816213",
+   "title": "Sustainability Specialist",
+   "org": "AtkinsRealis",
+   "location": "Toronto, Ontario, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/898816213-sustainability-specialist",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-24T19:57:17.715Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Toronto, Ontario, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "asks for 3 years of experience — count your lab, GIS and field years"
    ]
   },
   {
@@ -985,192 +1217,6 @@
    "fit": "yes",
    "fitWhy": [
     "lab work — like your hospital lab job"
-   ]
-  },
-  {
-   "id": "ecoworks-898836105",
-   "title": "Environmental Field Technician",
-   "org": "GEO Morphix Ltd.",
-   "location": "Almonte, Ontario, Canada",
-   "remote": "unknown",
-   "salaryMin": 49920,
-   "salaryMax": 66560,
-   "salaryText": "C$ 24 - C$ 32 / hour",
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/898836105-environmental-field-technician",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-24T06:42:42.905Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Almonte, Ontario, Canada",
-   "fit": "yes",
-   "fitWhy": [
-    "uses GIS — you have ArcGIS / QGIS",
-    "water / stream monitoring — you have OBBN training"
-   ]
-  },
-  {
-   "id": "ecoworks-898675367",
-   "title": "Systems Ecologist - Intern",
-   "org": "ESSA TECHNOLOGIES LTD.",
-   "location": "Vancouver, British Columbia, Canada",
-   "remote": "unknown",
-   "salaryMin": 52000,
-   "salaryMax": 72800,
-   "salaryText": "C$ 25 - C$ 35 / hour",
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/898675367-systems-ecologist-intern",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-24T06:42:42.905Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Internship · Vancouver, British Columbia, Canada",
-   "fit": "no",
-   "fitWhy": [
-    "only open to current students"
-   ]
-  },
-  {
-   "id": "ecoworks-545713849",
-   "title": "Technical Consultant I, Environmental Scientist",
-   "org": "Worley",
-   "location": "Calgary, Alberta, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/545713849-technical-consultant-i-environmental-scientist",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-24T06:42:42.905Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Calgary, Alberta, Canada",
-   "fit": "yes",
-   "fitWhy": [
-    "uses GIS — you have ArcGIS / QGIS",
-    "water / stream monitoring — you have OBBN training"
-   ]
-  },
-  {
-   "id": "ecoworks-906987341",
-   "title": "Division Assistant (Water and Wastewater Services)",
-   "org": "Region of Waterloo",
-   "location": "Kitchener, Ontario, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/906987341-division-assistant-water-and-wastewater-services",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-24T06:42:42.905Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Contract · Kitchener, Ontario, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "asks for 3 years of experience — count your lab, GIS and field years"
-   ]
-  },
-  {
-   "id": "ecoworks-896457163",
-   "title": "Wildlife Biologist (Intermediate)",
-   "org": "Associated Engineering",
-   "location": "Vancouver, British Columbia, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/896457163-wildlife-biologist-intermediate",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-24T06:42:42.905Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Vancouver, British Columbia, Canada",
-   "fit": "no",
-   "fitWhy": [
-    "asks for 5+ years of experience"
-   ]
-  },
-  {
-   "id": "ecoworks-901884818",
-   "title": "Embodied Carbon Analyst, Carbon Services",
-   "org": "Stok",
-   "location": "Remote (Vancouver, British Columbia, Canada)",
-   "remote": "remote",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/901884818-embodied-carbon-analyst-carbon-services",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-24T06:42:42.905Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Remote (Vancouver, British Columbia, Canada)",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-901884819",
-   "title": "Embodied Carbon Analysis Internship",
-   "org": "Stok",
-   "location": "Remote (Vancouver, British Columbia, Canada)",
-   "remote": "remote",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/901884819-embodied-carbon-analysis-internship",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-24T06:42:42.905Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Internship · Remote (Vancouver, British Columbia, Canada)",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-898816213",
-   "title": "Sustainability Specialist",
-   "org": "AtkinsRealis",
-   "location": "Toronto, Ontario, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/898816213-sustainability-specialist",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-24T06:42:42.905Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Toronto, Ontario, Canada",
-   "fit": "check",
-   "fitWhy": [
-    "asks for 3 years of experience — count your lab, GIS and field years"
    ]
   },
   {
@@ -2007,29 +2053,6 @@
    "vehicleRequired": false,
    "tenure": "temporary",
    "summary": "Team: Learning & Engagement Rate of Pay: $20.80 per hour Category: Peak-Seasonal (Non-Permanent) Duration: April 19 – September 11, 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 1 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Apply O",
-   "fit": "check",
-   "fitWhy": [
-    "asks for current students OR equivalent training and experience — you may qualify"
-   ]
-  },
-  {
-   "id": "toronto-zoo-9201012027238_156",
-   "title": "Seasonal Horticulture",
-   "org": "Toronto Zoo",
-   "location": "Toronto, ON",
-   "remote": "unknown",
-   "salaryMin": 39416,
-   "salaryMax": 39416,
-   "salaryText": "$18.95 per hour",
-   "category": "environmental",
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6bc020f1-8e3a-4ed0-afc7-34ff5157fca2&ccId=19000101_000001&lang=en_CA&selectedMenuKey=CurrentOpenings&jobId=577209",
-   "source": "Toronto Zoo",
-   "posted": "2026-12-11T11:58:00.000Z",
-   "closingDate": "2027-02-28",
-   "stillOpen": true,
-   "vehicleRequired": false,
-   "tenure": "temporary",
-   "summary": "Team: Horticulture Rate of Pay: $18.95 per hour Category: Peak- Seasonal (Non-Permanent) Duration: Approx. March 1 – October 8, 2027 Hours of Work: Up to 40 hours per week Number of Positions Open: 10 Looking for a career with a dynamic organization that is committed to protecting wildlife? We are interested in dedicated individuals who are positive, enthusiastic, and passionate about connecting people, animals, conservation science and traditional knowledge to fight extinction. Your Toronto Zoo makes animal well-being a priority in all operations and shows respect for all wildlife. Apply Onli",
    "fit": "check",
    "fitWhy": [
     "asks for current students OR equivalent training and experience — you may qualify"
