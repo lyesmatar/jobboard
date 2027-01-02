@@ -1,14 +1,14 @@
 {
- "generated": "2027-01-02T06:43:59.136Z",
- "count": 98,
+ "generated": "2027-01-02T18:35:42.231Z",
+ "count": 96,
  "sources": [
   {
    "id": "jobbank-ca",
    "name": "Job Bank Canada",
-   "raw": 209,
+   "raw": 182,
    "state": "ok",
-   "message": "Fetched 209 raw postings this run.",
-   "kept": 4
+   "message": "Fetched 182 raw postings this run.",
+   "kept": 3
   },
   {
    "id": "adzuna-ca",
@@ -16,7 +16,7 @@
    "raw": 210,
    "state": "ok",
    "message": "Fetched 210 raw postings this run.",
-   "kept": 12
+   "kept": 11
   },
   {
    "id": "workcabin",
@@ -45,9 +45,9 @@
   {
    "id": "gcjobs",
    "name": "GC Jobs (federal)",
-   "raw": 491,
+   "raw": 489,
    "state": "ok",
-   "message": "Fetched 491 raw postings this run.",
+   "message": "Fetched 489 raw postings this run.",
    "kept": 22
   },
   {
@@ -93,9 +93,9 @@
   {
    "id": "goodwork",
    "name": "GoodWork.ca",
-   "raw": 134,
+   "raw": 131,
    "state": "ok",
-   "message": "Fetched 134 raw postings this run.",
+   "message": "Fetched 131 raw postings this run.",
    "kept": 25
   },
   {
@@ -108,6 +108,29 @@
   }
  ],
  "jobs": [
+  {
+   "id": "adzuna-6029737407",
+   "title": "Pest Control Technician",
+   "org": "Rentokil Initial",
+   "location": "Brampton, Peel region",
+   "remote": "unknown",
+   "salaryMin": 50000,
+   "salaryMax": 50000,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://www.adzuna.ca/details/6029737407?utm_medium=api&utm_source=cc077b69",
+   "source": "Adzuna",
+   "posted": "2027-01-02T12:24:15Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "permanent",
+   "summary": "Job Description Job Description Applicants must be currently authorized to work in Canada. Please note that Rentokil Terminix does not provide Labour Market Impact Assessment (LMIA) sponsorship, work permit support, permanent residency support, or assistance with work permit renewals. The job advertisement is to build a candidate pipeline for the future openings. Salary Range: 42,000-$50,000 Annually About Rentokil-Terminix : Rentokil-Terminix Canada is one of the largest pest control providers…",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
   {
    "id": "Job Bank Canada-id=4218063",
    "title": "landscape gardener",
@@ -316,6 +339,29 @@
    ]
   },
   {
+   "id": "ecoworks-908686809",
+   "title": "Project Coordinator - Residential Construction",
+   "org": "SEYMOUR PACIFIC DEVELOPMENTS LTD.",
+   "location": "Winnipeg, Manitoba, Canada",
+   "remote": "unknown",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "category": "environmental",
+   "url": "https://ecoworks.eco.ca/jobs/908686809-project-coordinator-residential-construction",
+   "source": "ECOWorks (ECO Canada)",
+   "posted": "2026-12-31T18:31:06.280Z",
+   "closingDate": null,
+   "stillOpen": false,
+   "vehicleRequired": false,
+   "tenure": "unknown",
+   "summary": "Full-time · Winnipeg, Manitoba, Canada",
+   "fit": "check",
+   "fitWhy": [
+    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
+   ]
+  },
+  {
    "id": "Job Bank Canada-id=268543B1798675200",
    "title": "supply teacher - elementary school",
    "org": "Centre de services scolaire Marguerite-Bourgeoys",
@@ -356,52 +402,6 @@
    "vehicleRequired": false,
    "tenure": "permanent",
    "summary": "Job Description Job Description Restoration Technician Burlington, Ontario | Full-time, permanent | $23–$27 per hour to start - Benefits Enjoy hands-on work and want to build your skills in property restoration? Join a small, supportive team helping homeowners and businesses recover after water, fire and other property damage. The Technician will work alongside an experienced Lead and another Technician. Water restoration is the main focus, with fire cleanup, mould remediation, controlled demol…",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "Job Bank Canada-id=3736309",
-   "title": "day camp counsellor - recreation",
-   "org": "Township of Wellington North",
-   "location": "Kenilworth (ON)",
-   "remote": "unknown",
-   "salaryMin": 39666,
-   "salaryMax": 39666,
-   "salaryText": "$19.07 hourly",
-   "category": "education",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51017623",
-   "source": "Job Bank Canada",
-   "posted": "2026-12-31T06:50:00Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": null,
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
-   "id": "ecoworks-908686809",
-   "title": "Project Coordinator - Residential Construction",
-   "org": "SEYMOUR PACIFIC DEVELOPMENTS LTD.",
-   "location": "Winnipeg, Manitoba, Canada",
-   "remote": "unknown",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://ecoworks.eco.ca/jobs/908686809-project-coordinator-residential-construction",
-   "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-31T06:40:32.402Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Full-time · Winnipeg, Manitoba, Canada",
    "fit": "check",
    "fitWhy": [
     "no hard blocker found, but nothing in the posting matches your field experience — read it first"
@@ -546,52 +546,6 @@
    ]
   },
   {
-   "id": "adzuna-6022018287",
-   "title": "Quality Control Lab Technician",
-   "org": "TalentSphere",
-   "location": "East York, Toronto",
-   "remote": "onsite",
-   "salaryMin": 60000,
-   "salaryMax": 70000,
-   "salaryText": null,
-   "category": "research",
-   "url": "https://www.adzuna.ca/details/6022018287?utm_medium=api&utm_source=cc077b69",
-   "source": "Adzuna",
-   "posted": "2026-12-26T12:23:41Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "permanent",
-   "summary": "Job Description Job Description Location: Toronto, ON | On-site Salary: $60,000 - $70,000 Employment: Full-time, Permanent Schedule: 12-hour continental-style shifts, including every second weekend Openings: Multiple positions available Quality Control Lab Technician If your favourite question in the lab is \"Why?\", we'd like to meet you. A result doesn't look right. A sample behaves differently than expected. Something on the production floor doesn't quite add up. Do you simply record the findi…",
-   "fit": "yes",
-   "fitWhy": [
-    "lab work — like your hospital lab job"
-   ]
-  },
-  {
-   "id": "adzuna-6021992247",
-   "title": "Field Technician",
-   "org": "Action Restaurant Equipment Services",
-   "location": "Markham, York region",
-   "remote": "unknown",
-   "salaryMin": 54080,
-   "salaryMax": 70720,
-   "salaryText": null,
-   "category": "environmental",
-   "url": "https://www.adzuna.ca/details/6021992247?utm_medium=api&utm_source=cc077b69",
-   "source": "Adzuna",
-   "posted": "2026-12-26T12:13:48Z",
-   "closingDate": null,
-   "stillOpen": false,
-   "vehicleRequired": false,
-   "tenure": "unknown",
-   "summary": "Job Description Job Description Field Technician - Restaurant & Bakery Equipment Action offers competitive pay, great benefits, full-time employment, laptop, phone, company vehicle, in-house & factory training. Sometimes a customer may even give you a free muffin! The Company: Located in North Toronto, Southern Ontario Since 1979 Action Restaurant Services Ltd. has diagnosed, repaired, and installed commercial restaurant & bakery equipment. You have the ability to be organized, maintain a perso…",
-   "fit": "check",
-   "fitWhy": [
-    "no hard blocker found, but nothing in the posting matches your field experience — read it first"
-   ]
-  },
-  {
    "id": "ecoworks-898836105",
    "title": "Environmental Field Technician",
    "org": "GEO Morphix Ltd.",
@@ -603,7 +557,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/898836105-environmental-field-technician",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-26T06:40:32.402Z",
+   "posted": "2026-12-26T18:31:06.280Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -627,7 +581,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/898675367-systems-ecologist-intern",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-26T06:40:32.402Z",
+   "posted": "2026-12-26T18:31:06.280Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -650,7 +604,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/545713849-technical-consultant-i-environmental-scientist",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-26T06:40:32.402Z",
+   "posted": "2026-12-26T18:31:06.280Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -674,7 +628,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/906987341-division-assistant-water-and-wastewater-services",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-26T06:40:32.402Z",
+   "posted": "2026-12-26T18:31:06.280Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -697,7 +651,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/896457163-wildlife-biologist-intermediate",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-26T06:40:32.402Z",
+   "posted": "2026-12-26T18:31:06.280Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
@@ -720,7 +674,7 @@
    "category": "environmental",
    "url": "https://ecoworks.eco.ca/jobs/901884818-embodied-carbon-analyst-carbon-services",
    "source": "ECOWorks (ECO Canada)",
-   "posted": "2026-12-26T06:40:32.402Z",
+   "posted": "2026-12-26T18:31:06.280Z",
    "closingDate": null,
    "stillOpen": false,
    "vehicleRequired": false,
